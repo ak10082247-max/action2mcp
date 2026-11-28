@@ -1,5 +1,5 @@
 {
-  "cursor": 22,
+  "cursor": 36,
   "contacted_domains": [
     "maidavaledentist.co.uk",
     "aerodentistry.com",
@@ -364,22 +364,30 @@
     {
       "domain": "oculus2020.com",
       "email": "oculus2020@aol.com",
-      "sent_date": "2026-11-25T09:52:00.404823+00:00"
+      "sent_date": "2026-11-25T09:52:00.404823+00:00",
+      "followup_sent": true,
+      "followup_sent_at": "2026-11-28T20:54:23.449221+00:00"
     },
     {
       "domain": "hamiltonplazavision.com",
       "email": "hamiltonplazavision@aol.com",
-      "sent_date": "2026-11-25T09:52:06.113388+00:00"
+      "sent_date": "2026-11-25T09:52:06.113388+00:00",
+      "followup_sent": true,
+      "followup_sent_at": "2026-11-28T20:54:23.449221+00:00"
     },
     {
       "domain": "progressivepodiatryny.com",
       "email": "drbreth@progressivepodiatryny.com",
-      "sent_date": "2026-11-25T09:52:11.820370+00:00"
+      "sent_date": "2026-11-25T09:52:11.820370+00:00",
+      "followup_sent": true,
+      "followup_sent_at": "2026-11-28T20:54:23.449221+00:00"
     },
     {
       "domain": "wrigleyvillevet.com",
       "email": "info@wrigleyvillevet.com",
-      "sent_date": "2026-11-25T22:30:07.370108+00:00"
+      "sent_date": "2026-11-25T22:30:07.370108+00:00",
+      "followup_sent": true,
+      "followup_sent_at": "2026-11-28T20:54:23.449221+00:00"
     },
     {
       "domain": "satellitehealthcare.com",
@@ -492,7 +500,7 @@
       "sent_date": "2026-11-28T08:54:31.560229+00:00"
     }
   ],
-  "updated_at": "2026-11-28T08:54:52.234181+00:00",
+  "updated_at": "2026-11-28T20:54:39.997683+00:00",
   "bounced_emails": [
     "bpc@mbchc.com",
     "info@coloradohearing.net"
