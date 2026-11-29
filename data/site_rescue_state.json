@@ -1,5 +1,5 @@
 {
-  "cursor": 36,
+  "cursor": 50,
   "contacted_domains": [
     "maidavaledentist.co.uk",
     "aerodentistry.com",
@@ -392,22 +392,30 @@
     {
       "domain": "satellitehealthcare.com",
       "email": "info@satellitehealth.com",
-      "sent_date": "2026-11-26T09:29:50.412995+00:00"
+      "sent_date": "2026-11-26T09:29:50.412995+00:00",
+      "followup_sent": true,
+      "followup_sent_at": "2026-11-29T08:43:51.665311+00:00"
     },
     {
       "domain": "danforthpainclinic.ca",
       "email": "danforthpainclinic@gmail.com",
-      "sent_date": "2026-11-26T22:19:15.258309+00:00"
+      "sent_date": "2026-11-26T22:19:15.258309+00:00",
+      "followup_sent": true,
+      "followup_sent_at": "2026-11-29T08:43:51.665311+00:00"
     },
     {
       "domain": "vectoronto.com",
       "email": "info@vectoronto.com",
-      "sent_date": "2026-11-26T22:19:20.952193+00:00"
+      "sent_date": "2026-11-26T22:19:20.952193+00:00",
+      "followup_sent": true,
+      "followup_sent_at": "2026-11-29T08:43:51.665311+00:00"
     },
     {
       "domain": "ctvrc.ca",
       "email": "info@ctvrc.ca",
-      "sent_date": "2026-11-26T22:19:26.611134+00:00"
+      "sent_date": "2026-11-26T22:19:26.611134+00:00",
+      "followup_sent": true,
+      "followup_sent_at": "2026-11-29T08:43:51.665311+00:00"
     },
     {
       "domain": "mymbchc.org",
@@ -500,7 +508,7 @@
       "sent_date": "2026-11-28T08:54:31.560229+00:00"
     }
   ],
-  "updated_at": "2026-11-28T20:54:39.997683+00:00",
+  "updated_at": "2026-11-29T08:44:06.988122+00:00",
   "bounced_emails": [
     "bpc@mbchc.com",
     "info@coloradohearing.net"
