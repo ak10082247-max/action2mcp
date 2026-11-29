@@ -1,5 +1,5 @@
 {
-  "cursor": 50,
+  "cursor": 64,
   "contacted_domains": [
     "maidavaledentist.co.uk",
     "aerodentistry.com",
@@ -60,7 +60,9 @@
     "microfaculty.co.uk",
     "icedentalimplants.co.uk",
     "poundswickdentalpractice.co.uk",
-    "mountroadsurgery.co.uk"
+    "mountroadsurgery.co.uk",
+    "claritytesting.com",
+    "eyeshoppe7th.com"
   ],
   "contacted_emails": [
     "info@maidavaledentist.co.uk",
@@ -122,7 +124,9 @@
     "nelondonicb.microfaculty@nhs.net",
     "reception@icedental.institute",
     "info@poundswickdentalpractice.co.uk",
-    "cmccg.mountroadsurgery@nhs.net"
+    "cmccg.mountroadsurgery@nhs.net",
+    "info@claritytesting.com",
+    "eyeshoppe7@gmail.com"
   ],
   "history": [
     {
@@ -425,22 +429,30 @@
     {
       "domain": "godentalgroup.com",
       "email": "godentalgroup@gmail.com",
-      "sent_date": "2026-11-27T09:40:47.919173+00:00"
+      "sent_date": "2026-11-27T09:40:47.919173+00:00",
+      "followup_sent": true,
+      "followup_sent_at": "2026-11-29T21:17:30.451714+00:00"
     },
     {
       "domain": "queenannefamilydental.com",
       "email": "info@queenannefamilydental.com",
-      "sent_date": "2026-11-27T09:40:53.669144+00:00"
+      "sent_date": "2026-11-27T09:40:53.669144+00:00",
+      "followup_sent": true,
+      "followup_sent_at": "2026-11-29T21:17:30.451714+00:00"
     },
     {
       "domain": "crownhillsmiles.com",
       "email": "info@crownhillsmiles.com",
-      "sent_date": "2026-11-27T09:40:59.558152+00:00"
+      "sent_date": "2026-11-27T09:40:59.558152+00:00",
+      "followup_sent": true,
+      "followup_sent_at": "2026-11-29T21:17:30.451714+00:00"
     },
     {
       "domain": "fredhutch.org",
       "email": "media@fredhutch.org",
-      "sent_date": "2026-11-27T09:41:05.376491+00:00"
+      "sent_date": "2026-11-27T09:41:05.376491+00:00",
+      "followup_sent": true,
+      "followup_sent_at": "2026-11-29T21:17:30.451714+00:00"
     },
     {
       "domain": "fourpawsvetcenter.com",
@@ -506,9 +518,19 @@
       "domain": "mountroadsurgery.co.uk",
       "email": "cmccg.mountroadsurgery@nhs.net",
       "sent_date": "2026-11-28T08:54:31.560229+00:00"
+    },
+    {
+      "domain": "claritytesting.com",
+      "email": "info@claritytesting.com",
+      "sent_date": "2026-11-29T21:17:19.932587+00:00"
+    },
+    {
+      "domain": "eyeshoppe7th.com",
+      "email": "eyeshoppe7@gmail.com",
+      "sent_date": "2026-11-29T21:17:25.450586+00:00"
     }
   ],
-  "updated_at": "2026-11-29T08:44:06.988122+00:00",
+  "updated_at": "2026-11-29T21:17:44.914897+00:00",
   "bounced_emails": [
     "bpc@mbchc.com",
     "info@coloradohearing.net"
