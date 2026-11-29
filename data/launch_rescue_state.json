@@ -5,7 +5,8 @@
     "myballast.pro",
     "paneloui.com",
     "marketplace.visualstudio.com",
-    "tide.pinme.dev"
+    "tide.pinme.dev",
+    "david.alvarezrosa.com"
   ],
   "contacted_emails": [
     "yugakhans@gmail.com",
@@ -13,7 +14,8 @@
     "contact@myballast.pro",
     "govindalapudisrinath@gmail.com",
     "support@puzaricloud.in",
-    "ilemon18n@163.com"
+    "ilemon18n@163.com",
+    "david@alvarezrosa.com"
   ],
   "bounced_emails": [],
   "replied_emails": [],
@@ -60,7 +62,12 @@
       "sent_date": "2026-11-24T10:21:15.390094+00:00",
       "followup_sent": true,
       "followup_sent_at": "2026-11-26T21:52:20.275146+00:00"
+    },
+    {
+      "domain": "david.alvarezrosa.com",
+      "email": "david@alvarezrosa.com",
+      "sent_date": "2026-11-29T20:50:42.770772+00:00"
     }
   ],
-  "updated_at": "2026-11-26T21:52:21.115074+00:00"
+  "updated_at": "2026-11-29T20:50:42.770845+00:00"
 }
