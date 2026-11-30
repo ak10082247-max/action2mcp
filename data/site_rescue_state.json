@@ -1,5 +1,5 @@
 {
-  "cursor": 64,
+  "cursor": 78,
   "contacted_domains": [
     "maidavaledentist.co.uk",
     "aerodentistry.com",
@@ -457,7 +457,9 @@
     {
       "domain": "fourpawsvetcenter.com",
       "email": "fpvcvets@gmail.com",
-      "sent_date": "2026-11-27T09:41:11.148365+00:00"
+      "sent_date": "2026-11-27T09:41:11.148365+00:00",
+      "followup_sent": true,
+      "followup_sent_at": "2026-11-30T09:49:48.193707+00:00"
     },
     {
       "domain": "interbayvet.com",
@@ -467,17 +469,23 @@
     {
       "domain": "seatownvet.com",
       "email": "info@seatownvet.com",
-      "sent_date": "2026-11-27T09:41:22.663829+00:00"
+      "sent_date": "2026-11-27T09:41:22.663829+00:00",
+      "followup_sent": true,
+      "followup_sent_at": "2026-11-30T09:49:48.193707+00:00"
     },
     {
       "domain": "seattlechinesemedicalcenter.com",
       "email": "seattlechinesemedicalcenter@yahoo.com",
-      "sent_date": "2026-11-27T09:41:28.456121+00:00"
+      "sent_date": "2026-11-27T09:41:28.456121+00:00",
+      "followup_sent": true,
+      "followup_sent_at": "2026-11-30T09:49:48.193707+00:00"
     },
     {
       "domain": "soundmedicineandwellness.com",
       "email": "info@soundmedicineandwellness.com",
-      "sent_date": "2026-11-27T09:41:34.329135+00:00"
+      "sent_date": "2026-11-27T09:41:34.329135+00:00",
+      "followup_sent": true,
+      "followup_sent_at": "2026-11-30T09:49:48.193707+00:00"
     },
     {
       "domain": "nwtcseattle.com",
@@ -530,7 +538,7 @@
       "sent_date": "2026-11-29T21:17:25.450586+00:00"
     }
   ],
-  "updated_at": "2026-11-29T21:17:44.914897+00:00",
+  "updated_at": "2026-11-30T09:50:02.866568+00:00",
   "bounced_emails": [
     "bpc@mbchc.com",
     "info@coloradohearing.net"
