@@ -1,5 +1,5 @@
 {
-  "cursor": 92,
+  "cursor": 106,
   "contacted_domains": [
     "maidavaledentist.co.uk",
     "aerodentistry.com",
@@ -522,22 +522,30 @@
     {
       "domain": "microfaculty.co.uk",
       "email": "nelondonicb.microfaculty@nhs.net",
-      "sent_date": "2026-11-27T21:57:42.288646+00:00"
+      "sent_date": "2026-11-27T21:57:42.288646+00:00",
+      "followup_sent": true,
+      "followup_sent_at": "2026-12-02T04:22:36.482664+00:00"
     },
     {
       "domain": "icedentalimplants.co.uk",
       "email": "reception@icedental.institute",
-      "sent_date": "2026-11-28T08:54:19.229277+00:00"
+      "sent_date": "2026-11-28T08:54:19.229277+00:00",
+      "followup_sent": true,
+      "followup_sent_at": "2026-12-02T04:22:36.482664+00:00"
     },
     {
       "domain": "poundswickdentalpractice.co.uk",
       "email": "info@poundswickdentalpractice.co.uk",
-      "sent_date": "2026-11-28T08:54:25.435996+00:00"
+      "sent_date": "2026-11-28T08:54:25.435996+00:00",
+      "followup_sent": true,
+      "followup_sent_at": "2026-12-02T04:22:36.482664+00:00"
     },
     {
       "domain": "mountroadsurgery.co.uk",
       "email": "cmccg.mountroadsurgery@nhs.net",
-      "sent_date": "2026-11-28T08:54:31.560229+00:00"
+      "sent_date": "2026-11-28T08:54:31.560229+00:00",
+      "followup_sent": true,
+      "followup_sent_at": "2026-12-02T04:22:36.482664+00:00"
     },
     {
       "domain": "claritytesting.com",
@@ -560,7 +568,7 @@
       "sent_date": "2026-12-01T03:50:34.617613+00:00"
     }
   ],
-  "updated_at": "2026-12-01T03:50:54.560451+00:00",
+  "updated_at": "2026-12-02T04:22:51.094192+00:00",
   "bounced_emails": [
     "bpc@mbchc.com",
     "info@coloradohearing.net"
