@@ -66,8 +66,10 @@
     {
       "domain": "david.alvarezrosa.com",
       "email": "david@alvarezrosa.com",
-      "sent_date": "2026-11-29T20:50:42.770772+00:00"
+      "sent_date": "2026-11-29T20:50:42.770772+00:00",
+      "followup_sent": true,
+      "followup_sent_at": "2026-12-02T03:24:52.195281+00:00"
     }
   ],
-  "updated_at": "2026-11-29T20:50:42.770845+00:00"
+  "updated_at": "2026-12-02T03:24:52.939254+00:00"
 }
