@@ -127,7 +127,8 @@
     "kinyatanaka-code/kinbot",
     "dvnmr/dvnmr.github.io",
     "Ismael1995Developer/website-jur-dico-karine",
-    "bulutarkan/mac-mcp"
+    "bulutarkan/mac-mcp",
+    "camilogomezc123/Cuadro-de-turnos"
   ],
   "contacted_emails": [
     "contact@julienc.me",
@@ -257,7 +258,8 @@
     "hezhedemo@gmail.com",
     "dvnmr7@gmail.com",
     "ismael1995internacional@gmail.com",
-    "tarkanbulut96@gmail.com"
+    "tarkanbulut96@gmail.com",
+    "camilogomezc123@gmail.com"
   ],
   "history": [
     {
@@ -1027,6 +1029,12 @@
       "email": "tarkanbulut96@gmail.com",
       "tool_count": 67,
       "sent_date": "2026-12-01T02:45:23.698575+00:00"
+    },
+    {
+      "repo": "camilogomezc123/Cuadro-de-turnos",
+      "email": "camilogomezc123@gmail.com",
+      "tool_count": 1,
+      "sent_date": "2026-12-02T03:10:25.205416+00:00"
     }
   ],
   "skipped_no_email_repos": [
@@ -1064,7 +1072,7 @@
     "strelov1/freehire",
     "xen0bit/pwrgrep-rules"
   ],
-  "updated_at": "2026-12-01T02:45:23.698670+00:00",
+  "updated_at": "2026-12-02T03:10:25.205463+00:00",
   "bounced_emails": [
     "41151138@comunidadort.edu.ar",
     "contact@ads4gpts.com",
