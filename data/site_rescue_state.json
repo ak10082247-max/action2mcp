@@ -604,10 +604,11 @@
       "sent_date": "2026-12-03T09:00:52.199006+00:00"
     }
   ],
-  "updated_at": "2026-12-03T09:01:12.857870+00:00",
+  "updated_at": "2026-12-04T04:40:58.455469+00:00",
   "bounced_emails": [
     "bpc@mbchc.com",
-    "info@coloradohearing.net"
+    "info@coloradohearing.net",
+    "info@eyemds.net"
   ],
   "replied_emails": [
     "info@interbayvet.com"
@@ -619,6 +620,7 @@
   "bounce_reset_at": "2026-11-20T12:15:00+00:00",
   "post_fix_bounced_emails": [
     "bpc@mbchc.com",
-    "info@coloradohearing.net"
+    "info@coloradohearing.net",
+    "info@eyemds.net"
   ]
 }
