@@ -1,5 +1,5 @@
 {
-  "cursor": 0,
+  "cursor": 14,
   "contacted_domains": [
     "maidavaledentist.co.uk",
     "aerodentistry.com",
@@ -68,7 +68,11 @@
     "capitolhill-dentist.com",
     "seattledentalarts.com",
     "espressodental.com",
-    "eyemds.net"
+    "eyemds.net",
+    "orthodontist.co.uk",
+    "heathstreetdental.co.uk",
+    "banksoptometrists.co.uk",
+    "whiteandcodental.co.uk"
   ],
   "contacted_emails": [
     "info@maidavaledentist.co.uk",
@@ -138,7 +142,11 @@
     "clinic@chmdentistry.com",
     "staff@seattledentalarts.com",
     "info@weomedia.com",
-    "info@eyemds.net"
+    "info@eyemds.net",
+    "info@orthodontist.co.uk",
+    "info@heathstreetdental.co.uk",
+    "info@banksoptometrists.co.uk",
+    "rise@whiteandcodental.co.uk"
   ],
   "history": [
     {
@@ -602,9 +610,29 @@
       "domain": "eyemds.net",
       "email": "info@eyemds.net",
       "sent_date": "2026-12-03T09:00:52.199006+00:00"
+    },
+    {
+      "domain": "orthodontist.co.uk",
+      "email": "info@orthodontist.co.uk",
+      "sent_date": "2026-12-04T08:19:15.493134+00:00"
+    },
+    {
+      "domain": "heathstreetdental.co.uk",
+      "email": "info@heathstreetdental.co.uk",
+      "sent_date": "2026-12-04T08:19:21.270262+00:00"
+    },
+    {
+      "domain": "banksoptometrists.co.uk",
+      "email": "info@banksoptometrists.co.uk",
+      "sent_date": "2026-12-04T08:19:26.920525+00:00"
+    },
+    {
+      "domain": "whiteandcodental.co.uk",
+      "email": "rise@whiteandcodental.co.uk",
+      "sent_date": "2026-12-04T08:19:32.525979+00:00"
     }
   ],
-  "updated_at": "2026-12-04T04:40:58.455469+00:00",
+  "updated_at": "2026-12-04T08:19:32.526054+00:00",
   "bounced_emails": [
     "bpc@mbchc.com",
     "info@coloradohearing.net",
