@@ -1,5 +1,5 @@
 {
-  "cursor": 42,
+  "cursor": 56,
   "contacted_domains": [
     "maidavaledentist.co.uk",
     "aerodentistry.com",
@@ -73,7 +73,9 @@
     "heathstreetdental.co.uk",
     "banksoptometrists.co.uk",
     "whiteandcodental.co.uk",
-    "marchmontdentalcare.co.uk"
+    "marchmontdentalcare.co.uk",
+    "carrollgardenspediatricdentistry.com",
+    "cardiacservicescenter.com"
   ],
   "contacted_emails": [
     "info@maidavaledentist.co.uk",
@@ -148,7 +150,9 @@
     "info@heathstreetdental.co.uk",
     "info@banksoptometrists.co.uk",
     "rise@whiteandcodental.co.uk",
-    "enquiries@marchmontdentalcare.co.uk"
+    "enquiries@marchmontdentalcare.co.uk",
+    "reception@cgpediatricdentistry.com",
+    "hebae@cardiacservicescenter.com"
   ],
   "history": [
     {
@@ -596,17 +600,23 @@
     {
       "domain": "capitolhill-dentist.com",
       "email": "clinic@chmdentistry.com",
-      "sent_date": "2026-12-03T09:00:34.052747+00:00"
+      "sent_date": "2026-12-03T09:00:34.052747+00:00",
+      "followup_sent": true,
+      "followup_sent_at": "2026-12-05T21:17:30.292012+00:00"
     },
     {
       "domain": "seattledentalarts.com",
       "email": "staff@seattledentalarts.com",
-      "sent_date": "2026-12-03T09:00:40.111726+00:00"
+      "sent_date": "2026-12-03T09:00:40.111726+00:00",
+      "followup_sent": true,
+      "followup_sent_at": "2026-12-05T21:17:30.292012+00:00"
     },
     {
       "domain": "espressodental.com",
       "email": "info@weomedia.com",
-      "sent_date": "2026-12-03T09:00:46.064230+00:00"
+      "sent_date": "2026-12-03T09:00:46.064230+00:00",
+      "followup_sent": true,
+      "followup_sent_at": "2026-12-05T21:17:30.292012+00:00"
     },
     {
       "domain": "eyemds.net",
@@ -637,9 +647,19 @@
       "domain": "marchmontdentalcare.co.uk",
       "email": "enquiries@marchmontdentalcare.co.uk",
       "sent_date": "2026-12-05T09:00:06.960687+00:00"
+    },
+    {
+      "domain": "carrollgardenspediatricdentistry.com",
+      "email": "reception@cgpediatricdentistry.com",
+      "sent_date": "2026-12-05T21:17:19.373313+00:00"
+    },
+    {
+      "domain": "cardiacservicescenter.com",
+      "email": "hebae@cardiacservicescenter.com",
+      "sent_date": "2026-12-05T21:17:25.291046+00:00"
     }
   ],
-  "updated_at": "2026-12-05T09:00:06.960783+00:00",
+  "updated_at": "2026-12-05T21:17:40.130733+00:00",
   "bounced_emails": [
     "bpc@mbchc.com",
     "info@coloradohearing.net",
