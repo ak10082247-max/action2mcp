@@ -1080,7 +1080,7 @@
     "strelov1/freehire",
     "xen0bit/pwrgrep-rules"
   ],
-  "updated_at": "2026-12-05T20:43:52.131510+00:00",
+  "updated_at": "2026-12-05T20:47:14.153612+00:00",
   "bounced_emails": [
     "41151138@comunidadort.edu.ar",
     "contact@ads4gpts.com",
@@ -1103,7 +1103,7 @@
   "paid_sales": 0,
   "daily_cap": 20,
   "cutoff_date": "2026-12-12",
-  "paused_reason": "",
+  "paused_reason": "PAUSED_HIGH_BOUNCE",
   "bounce_reset_at": "2026-11-20T12:15:00+00:00",
   "post_fix_bounced_emails": [
     "le.dat0312@gmail.com"
