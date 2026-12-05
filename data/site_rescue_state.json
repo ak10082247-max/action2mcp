@@ -1,5 +1,5 @@
 {
-  "cursor": 28,
+  "cursor": 42,
   "contacted_domains": [
     "maidavaledentist.co.uk",
     "aerodentistry.com",
@@ -72,7 +72,8 @@
     "orthodontist.co.uk",
     "heathstreetdental.co.uk",
     "banksoptometrists.co.uk",
-    "whiteandcodental.co.uk"
+    "whiteandcodental.co.uk",
+    "marchmontdentalcare.co.uk"
   ],
   "contacted_emails": [
     "info@maidavaledentist.co.uk",
@@ -146,7 +147,8 @@
     "info@orthodontist.co.uk",
     "info@heathstreetdental.co.uk",
     "info@banksoptometrists.co.uk",
-    "rise@whiteandcodental.co.uk"
+    "rise@whiteandcodental.co.uk",
+    "enquiries@marchmontdentalcare.co.uk"
   ],
   "history": [
     {
@@ -630,9 +632,14 @@
       "domain": "whiteandcodental.co.uk",
       "email": "rise@whiteandcodental.co.uk",
       "sent_date": "2026-12-04T08:19:32.525979+00:00"
+    },
+    {
+      "domain": "marchmontdentalcare.co.uk",
+      "email": "enquiries@marchmontdentalcare.co.uk",
+      "sent_date": "2026-12-05T09:00:06.960687+00:00"
     }
   ],
-  "updated_at": "2026-12-04T21:28:53.415148+00:00",
+  "updated_at": "2026-12-05T09:00:06.960783+00:00",
   "bounced_emails": [
     "bpc@mbchc.com",
     "info@coloradohearing.net",
