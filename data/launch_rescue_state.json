@@ -7,7 +7,8 @@
     "marketplace.visualstudio.com",
     "tide.pinme.dev",
     "david.alvarezrosa.com",
-    "personaz.vercel.app"
+    "personaz.vercel.app",
+    "speicherstadt.org"
   ],
   "contacted_emails": [
     "yugakhans@gmail.com",
@@ -17,7 +18,8 @@
     "support@puzaricloud.in",
     "ilemon18n@163.com",
     "david@alvarezrosa.com",
-    "grarthure@gmail.com"
+    "grarthure@gmail.com",
+    "tristanteufel@googlemail.com"
   ],
   "bounced_emails": [],
   "replied_emails": [],
@@ -76,7 +78,12 @@
       "domain": "personaz.vercel.app",
       "email": "grarthure@gmail.com",
       "sent_date": "2026-12-04T08:07:22.989889+00:00"
+    },
+    {
+      "domain": "speicherstadt.org",
+      "email": "tristanteufel@googlemail.com",
+      "sent_date": "2026-12-05T20:50:28.728554+00:00"
     }
   ],
-  "updated_at": "2026-12-04T08:07:22.989967+00:00"
+  "updated_at": "2026-12-05T20:50:28.728640+00:00"
 }
