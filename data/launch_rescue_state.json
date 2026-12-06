@@ -77,7 +77,9 @@
     {
       "domain": "personaz.vercel.app",
       "email": "grarthure@gmail.com",
-      "sent_date": "2026-12-04T08:07:22.989889+00:00"
+      "sent_date": "2026-12-04T08:07:22.989889+00:00",
+      "followup_sent": true,
+      "followup_sent_at": "2026-12-06T20:51:37.622097+00:00"
     },
     {
       "domain": "speicherstadt.org",
@@ -85,5 +87,5 @@
       "sent_date": "2026-12-05T20:50:28.728554+00:00"
     }
   ],
-  "updated_at": "2026-12-05T20:50:28.728640+00:00"
+  "updated_at": "2026-12-06T20:51:38.420458+00:00"
 }
