@@ -1,5 +1,5 @@
 {
-  "cursor": 56,
+  "cursor": 70,
   "contacted_domains": [
     "maidavaledentist.co.uk",
     "aerodentistry.com",
@@ -75,7 +75,10 @@
     "whiteandcodental.co.uk",
     "marchmontdentalcare.co.uk",
     "carrollgardenspediatricdentistry.com",
-    "cardiacservicescenter.com"
+    "cardiacservicescenter.com",
+    "ultimatespectacle.com",
+    "sfunit.com",
+    "nearnorthhealth.org"
   ],
   "contacted_emails": [
     "info@maidavaledentist.co.uk",
@@ -152,7 +155,10 @@
     "rise@whiteandcodental.co.uk",
     "enquiries@marchmontdentalcare.co.uk",
     "reception@cgpediatricdentistry.com",
-    "hebae@cardiacservicescenter.com"
+    "hebae@cardiacservicescenter.com",
+    "279@ultimatespectacle.com",
+    "info@sfunit.com",
+    "nninfo@nearnorthhealth.org"
   ],
   "history": [
     {
@@ -626,22 +632,30 @@
     {
       "domain": "orthodontist.co.uk",
       "email": "info@orthodontist.co.uk",
-      "sent_date": "2026-12-04T08:19:15.493134+00:00"
+      "sent_date": "2026-12-04T08:19:15.493134+00:00",
+      "followup_sent": true,
+      "followup_sent_at": "2026-12-06T08:51:09.435083+00:00"
     },
     {
       "domain": "heathstreetdental.co.uk",
       "email": "info@heathstreetdental.co.uk",
-      "sent_date": "2026-12-04T08:19:21.270262+00:00"
+      "sent_date": "2026-12-04T08:19:21.270262+00:00",
+      "followup_sent": true,
+      "followup_sent_at": "2026-12-06T08:51:09.435083+00:00"
     },
     {
       "domain": "banksoptometrists.co.uk",
       "email": "info@banksoptometrists.co.uk",
-      "sent_date": "2026-12-04T08:19:26.920525+00:00"
+      "sent_date": "2026-12-04T08:19:26.920525+00:00",
+      "followup_sent": true,
+      "followup_sent_at": "2026-12-06T08:51:09.435083+00:00"
     },
     {
       "domain": "whiteandcodental.co.uk",
       "email": "rise@whiteandcodental.co.uk",
-      "sent_date": "2026-12-04T08:19:32.525979+00:00"
+      "sent_date": "2026-12-04T08:19:32.525979+00:00",
+      "followup_sent": true,
+      "followup_sent_at": "2026-12-06T08:51:09.435083+00:00"
     },
     {
       "domain": "marchmontdentalcare.co.uk",
@@ -657,9 +671,24 @@
       "domain": "cardiacservicescenter.com",
       "email": "hebae@cardiacservicescenter.com",
       "sent_date": "2026-12-05T21:17:25.291046+00:00"
+    },
+    {
+      "domain": "ultimatespectacle.com",
+      "email": "279@ultimatespectacle.com",
+      "sent_date": "2026-12-06T08:50:52.729128+00:00"
+    },
+    {
+      "domain": "sfunit.com",
+      "email": "info@sfunit.com",
+      "sent_date": "2026-12-06T08:50:58.578387+00:00"
+    },
+    {
+      "domain": "nearnorthhealth.org",
+      "email": "nninfo@nearnorthhealth.org",
+      "sent_date": "2026-12-06T08:51:04.433961+00:00"
     }
   ],
-  "updated_at": "2026-12-05T21:17:40.130733+00:00",
+  "updated_at": "2026-12-06T08:51:24.736062+00:00",
   "bounced_emails": [
     "bpc@mbchc.com",
     "info@coloradohearing.net",
