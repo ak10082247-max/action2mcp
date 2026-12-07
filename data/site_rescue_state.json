@@ -1,5 +1,5 @@
 {
-  "cursor": 84,
+  "cursor": 98,
   "contacted_domains": [
     "maidavaledentist.co.uk",
     "aerodentistry.com",
@@ -78,7 +78,10 @@
     "cardiacservicescenter.com",
     "ultimatespectacle.com",
     "sfunit.com",
-    "nearnorthhealth.org"
+    "nearnorthhealth.org",
+    "qsdc.ca",
+    "bloordalevillageeyeclinic.com",
+    "eyeonoptical.com"
   ],
   "contacted_emails": [
     "info@maidavaledentist.co.uk",
@@ -158,7 +161,10 @@
     "hebae@cardiacservicescenter.com",
     "279@ultimatespectacle.com",
     "info@sfunit.com",
-    "nninfo@nearnorthhealth.org"
+    "nninfo@nearnorthhealth.org",
+    "info@qsdc.ca",
+    "info@bloordalevillageeyeclinic.com",
+    "info@eyeonoptical.com"
   ],
   "history": [
     {
@@ -660,7 +666,9 @@
     {
       "domain": "marchmontdentalcare.co.uk",
       "email": "enquiries@marchmontdentalcare.co.uk",
-      "sent_date": "2026-12-05T09:00:06.960687+00:00"
+      "sent_date": "2026-12-05T09:00:06.960687+00:00",
+      "followup_sent": true,
+      "followup_sent_at": "2026-12-07T09:47:58.175410+00:00"
     },
     {
       "domain": "carrollgardenspediatricdentistry.com",
@@ -686,9 +694,24 @@
       "domain": "nearnorthhealth.org",
       "email": "nninfo@nearnorthhealth.org",
       "sent_date": "2026-12-06T08:51:04.433961+00:00"
+    },
+    {
+      "domain": "qsdc.ca",
+      "email": "info@qsdc.ca",
+      "sent_date": "2026-12-07T09:47:41.821686+00:00"
+    },
+    {
+      "domain": "bloordalevillageeyeclinic.com",
+      "email": "info@bloordalevillageeyeclinic.com",
+      "sent_date": "2026-12-07T09:47:47.450128+00:00"
+    },
+    {
+      "domain": "eyeonoptical.com",
+      "email": "info@eyeonoptical.com",
+      "sent_date": "2026-12-07T09:47:53.174055+00:00"
     }
   ],
-  "updated_at": "2026-12-06T21:15:21.606798+00:00",
+  "updated_at": "2026-12-07T09:47:58.842943+00:00",
   "bounced_emails": [
     "bpc@mbchc.com",
     "info@coloradohearing.net",
