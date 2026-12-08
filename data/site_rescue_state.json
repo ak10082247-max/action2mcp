@@ -1,5 +1,5 @@
 {
-  "cursor": 112,
+  "cursor": 6,
   "contacted_domains": [
     "maidavaledentist.co.uk",
     "aerodentistry.com",
@@ -81,7 +81,8 @@
     "nearnorthhealth.org",
     "qsdc.ca",
     "bloordalevillageeyeclinic.com",
-    "eyeonoptical.com"
+    "eyeonoptical.com",
+    "lathomroadmedicalcentre.co.uk"
   ],
   "contacted_emails": [
     "info@maidavaledentist.co.uk",
@@ -164,7 +165,8 @@
     "nninfo@nearnorthhealth.org",
     "info@qsdc.ca",
     "info@bloordalevillageeyeclinic.com",
-    "info@eyeonoptical.com"
+    "info@eyeonoptical.com",
+    "newccg.lathom.patients@nhs.net"
   ],
   "history": [
     {
@@ -687,17 +689,23 @@
     {
       "domain": "ultimatespectacle.com",
       "email": "279@ultimatespectacle.com",
-      "sent_date": "2026-12-06T08:50:52.729128+00:00"
+      "sent_date": "2026-12-06T08:50:52.729128+00:00",
+      "followup_sent": true,
+      "followup_sent_at": "2026-12-08T19:31:49.760154+00:00"
     },
     {
       "domain": "sfunit.com",
       "email": "info@sfunit.com",
-      "sent_date": "2026-12-06T08:50:58.578387+00:00"
+      "sent_date": "2026-12-06T08:50:58.578387+00:00",
+      "followup_sent": true,
+      "followup_sent_at": "2026-12-08T19:31:49.760154+00:00"
     },
     {
       "domain": "nearnorthhealth.org",
       "email": "nninfo@nearnorthhealth.org",
-      "sent_date": "2026-12-06T08:51:04.433961+00:00"
+      "sent_date": "2026-12-06T08:51:04.433961+00:00",
+      "followup_sent": true,
+      "followup_sent_at": "2026-12-08T19:31:49.760154+00:00"
     },
     {
       "domain": "qsdc.ca",
@@ -713,9 +721,14 @@
       "domain": "eyeonoptical.com",
       "email": "info@eyeonoptical.com",
       "sent_date": "2026-12-07T09:47:53.174055+00:00"
+    },
+    {
+      "domain": "lathomroadmedicalcentre.co.uk",
+      "email": "newccg.lathom.patients@nhs.net",
+      "sent_date": "2026-12-08T19:31:44.758702+00:00"
     }
   ],
-  "updated_at": "2026-12-08T02:58:14.998164+00:00",
+  "updated_at": "2026-12-08T19:31:59.713167+00:00",
   "bounced_emails": [
     "bpc@mbchc.com",
     "info@coloradohearing.net",
