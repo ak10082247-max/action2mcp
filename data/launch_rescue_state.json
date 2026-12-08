@@ -8,7 +8,8 @@
     "tide.pinme.dev",
     "david.alvarezrosa.com",
     "personaz.vercel.app",
-    "speicherstadt.org"
+    "speicherstadt.org",
+    "portfolio-project-nu-sage.vercel.app"
   ],
   "contacted_emails": [
     "yugakhans@gmail.com",
@@ -19,7 +20,8 @@
     "ilemon18n@163.com",
     "david@alvarezrosa.com",
     "grarthure@gmail.com",
-    "tristanteufel@googlemail.com"
+    "tristanteufel@googlemail.com",
+    "muddasaralighafoor@gmail.com"
   ],
   "bounced_emails": [],
   "replied_emails": [],
@@ -84,8 +86,15 @@
     {
       "domain": "speicherstadt.org",
       "email": "tristanteufel@googlemail.com",
-      "sent_date": "2026-12-05T20:50:28.728554+00:00"
+      "sent_date": "2026-12-05T20:50:28.728554+00:00",
+      "followup_sent": true,
+      "followup_sent_at": "2026-12-08T02:30:17.677996+00:00"
+    },
+    {
+      "domain": "portfolio-project-nu-sage.vercel.app",
+      "email": "muddasaralighafoor@gmail.com",
+      "sent_date": "2026-12-08T02:30:12.677276+00:00"
     }
   ],
-  "updated_at": "2026-12-06T20:51:38.420458+00:00"
+  "updated_at": "2026-12-08T02:30:18.571474+00:00"
 }
