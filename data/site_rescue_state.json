@@ -1,5 +1,5 @@
 {
-  "cursor": 98,
+  "cursor": 112,
   "contacted_domains": [
     "maidavaledentist.co.uk",
     "aerodentistry.com",
@@ -673,12 +673,16 @@
     {
       "domain": "carrollgardenspediatricdentistry.com",
       "email": "reception@cgpediatricdentistry.com",
-      "sent_date": "2026-12-05T21:17:19.373313+00:00"
+      "sent_date": "2026-12-05T21:17:19.373313+00:00",
+      "followup_sent": true,
+      "followup_sent_at": "2026-12-08T02:58:09.656129+00:00"
     },
     {
       "domain": "cardiacservicescenter.com",
       "email": "hebae@cardiacservicescenter.com",
-      "sent_date": "2026-12-05T21:17:25.291046+00:00"
+      "sent_date": "2026-12-05T21:17:25.291046+00:00",
+      "followup_sent": true,
+      "followup_sent_at": "2026-12-08T02:58:09.656129+00:00"
     },
     {
       "domain": "ultimatespectacle.com",
@@ -711,7 +715,7 @@
       "sent_date": "2026-12-07T09:47:53.174055+00:00"
     }
   ],
-  "updated_at": "2026-12-07T09:47:58.842943+00:00",
+  "updated_at": "2026-12-08T02:58:14.998164+00:00",
   "bounced_emails": [
     "bpc@mbchc.com",
     "info@coloradohearing.net",
