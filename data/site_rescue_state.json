@@ -1,5 +1,5 @@
 {
-  "cursor": 6,
+  "cursor": 20,
   "contacted_domains": [
     "maidavaledentist.co.uk",
     "aerodentistry.com",
@@ -710,17 +710,23 @@
     {
       "domain": "qsdc.ca",
       "email": "info@qsdc.ca",
-      "sent_date": "2026-12-07T09:47:41.821686+00:00"
+      "sent_date": "2026-12-07T09:47:41.821686+00:00",
+      "followup_sent": true,
+      "followup_sent_at": "2026-12-09T12:43:38.036421+00:00"
     },
     {
       "domain": "bloordalevillageeyeclinic.com",
       "email": "info@bloordalevillageeyeclinic.com",
-      "sent_date": "2026-12-07T09:47:47.450128+00:00"
+      "sent_date": "2026-12-07T09:47:47.450128+00:00",
+      "followup_sent": true,
+      "followup_sent_at": "2026-12-09T12:43:38.036421+00:00"
     },
     {
       "domain": "eyeonoptical.com",
       "email": "info@eyeonoptical.com",
-      "sent_date": "2026-12-07T09:47:53.174055+00:00"
+      "sent_date": "2026-12-07T09:47:53.174055+00:00",
+      "followup_sent": true,
+      "followup_sent_at": "2026-12-09T12:43:38.036421+00:00"
     },
     {
       "domain": "lathomroadmedicalcentre.co.uk",
@@ -728,7 +734,7 @@
       "sent_date": "2026-12-08T19:31:44.758702+00:00"
     }
   ],
-  "updated_at": "2026-12-08T19:31:59.713167+00:00",
+  "updated_at": "2026-12-09T12:43:48.188040+00:00",
   "bounced_emails": [
     "bpc@mbchc.com",
     "info@coloradohearing.net",
