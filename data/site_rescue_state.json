@@ -1,5 +1,5 @@
 {
-  "cursor": 20,
+  "cursor": 34,
   "contacted_domains": [
     "maidavaledentist.co.uk",
     "aerodentistry.com",
@@ -82,7 +82,8 @@
     "qsdc.ca",
     "bloordalevillageeyeclinic.com",
     "eyeonoptical.com",
-    "lathomroadmedicalcentre.co.uk"
+    "lathomroadmedicalcentre.co.uk",
+    "physiotherapyinbristol.co.uk"
   ],
   "contacted_emails": [
     "info@maidavaledentist.co.uk",
@@ -166,7 +167,8 @@
     "info@qsdc.ca",
     "info@bloordalevillageeyeclinic.com",
     "info@eyeonoptical.com",
-    "newccg.lathom.patients@nhs.net"
+    "newccg.lathom.patients@nhs.net",
+    "info@pennyporter.co.uk"
   ],
   "history": [
     {
@@ -732,9 +734,14 @@
       "domain": "lathomroadmedicalcentre.co.uk",
       "email": "newccg.lathom.patients@nhs.net",
       "sent_date": "2026-12-08T19:31:44.758702+00:00"
+    },
+    {
+      "domain": "physiotherapyinbristol.co.uk",
+      "email": "info@pennyporter.co.uk",
+      "sent_date": "2026-12-10T04:06:29.436567+00:00"
     }
   ],
-  "updated_at": "2026-12-09T12:43:48.188040+00:00",
+  "updated_at": "2026-12-10T04:06:29.436691+00:00",
   "bounced_emails": [
     "bpc@mbchc.com",
     "info@coloradohearing.net",
