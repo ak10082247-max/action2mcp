@@ -9,7 +9,8 @@
     "david.alvarezrosa.com",
     "personaz.vercel.app",
     "speicherstadt.org",
-    "portfolio-project-nu-sage.vercel.app"
+    "portfolio-project-nu-sage.vercel.app",
+    "farseer.space"
   ],
   "contacted_emails": [
     "yugakhans@gmail.com",
@@ -21,7 +22,8 @@
     "david@alvarezrosa.com",
     "grarthure@gmail.com",
     "tristanteufel@googlemail.com",
-    "muddasaralighafoor@gmail.com"
+    "muddasaralighafoor@gmail.com",
+    "shane98c@gmail.com"
   ],
   "bounced_emails": [],
   "replied_emails": [],
@@ -96,7 +98,12 @@
       "sent_date": "2026-12-08T02:30:12.677276+00:00",
       "followup_sent": true,
       "followup_sent_at": "2026-12-10T03:32:19.727535+00:00"
+    },
+    {
+      "domain": "farseer.space",
+      "email": "shane98c@gmail.com",
+      "sent_date": "2026-12-10T23:24:32.800096+00:00"
     }
   ],
-  "updated_at": "2026-12-10T03:32:20.648570+00:00"
+  "updated_at": "2026-12-10T23:24:32.800191+00:00"
 }
