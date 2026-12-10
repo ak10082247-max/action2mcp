@@ -93,8 +93,10 @@
     {
       "domain": "portfolio-project-nu-sage.vercel.app",
       "email": "muddasaralighafoor@gmail.com",
-      "sent_date": "2026-12-08T02:30:12.677276+00:00"
+      "sent_date": "2026-12-08T02:30:12.677276+00:00",
+      "followup_sent": true,
+      "followup_sent_at": "2026-12-10T03:32:19.727535+00:00"
     }
   ],
-  "updated_at": "2026-12-08T02:30:18.571474+00:00"
+  "updated_at": "2026-12-10T03:32:20.648570+00:00"
 }
