@@ -1,5 +1,5 @@
 {
-  "cursor": 34,
+  "cursor": 48,
   "contacted_domains": [
     "maidavaledentist.co.uk",
     "aerodentistry.com",
@@ -83,7 +83,8 @@
     "bloordalevillageeyeclinic.com",
     "eyeonoptical.com",
     "lathomroadmedicalcentre.co.uk",
-    "physiotherapyinbristol.co.uk"
+    "physiotherapyinbristol.co.uk",
+    "goatmanandbatham.com"
   ],
   "contacted_emails": [
     "info@maidavaledentist.co.uk",
@@ -168,7 +169,8 @@
     "info@bloordalevillageeyeclinic.com",
     "info@eyeonoptical.com",
     "newccg.lathom.patients@nhs.net",
-    "info@pennyporter.co.uk"
+    "info@pennyporter.co.uk",
+    "reception@goatmanandbatham.com"
   ],
   "history": [
     {
@@ -733,15 +735,22 @@
     {
       "domain": "lathomroadmedicalcentre.co.uk",
       "email": "newccg.lathom.patients@nhs.net",
-      "sent_date": "2026-12-08T19:31:44.758702+00:00"
+      "sent_date": "2026-12-08T19:31:44.758702+00:00",
+      "followup_sent": true,
+      "followup_sent_at": "2026-12-11T00:04:05.136860+00:00"
     },
     {
       "domain": "physiotherapyinbristol.co.uk",
       "email": "info@pennyporter.co.uk",
       "sent_date": "2026-12-10T04:06:29.436567+00:00"
+    },
+    {
+      "domain": "goatmanandbatham.com",
+      "email": "reception@goatmanandbatham.com",
+      "sent_date": "2026-12-11T00:04:00.133652+00:00"
     }
   ],
-  "updated_at": "2026-12-10T04:06:29.436691+00:00",
+  "updated_at": "2026-12-11T00:04:05.867076+00:00",
   "bounced_emails": [
     "bpc@mbchc.com",
     "info@coloradohearing.net",
