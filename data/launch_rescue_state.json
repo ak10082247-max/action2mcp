@@ -10,7 +10,8 @@
     "personaz.vercel.app",
     "speicherstadt.org",
     "portfolio-project-nu-sage.vercel.app",
-    "farseer.space"
+    "farseer.space",
+    "denarika.app"
   ],
   "contacted_emails": [
     "yugakhans@gmail.com",
@@ -23,7 +24,8 @@
     "grarthure@gmail.com",
     "tristanteufel@googlemail.com",
     "muddasaralighafoor@gmail.com",
-    "shane98c@gmail.com"
+    "shane98c@gmail.com",
+    "support@denarika.app"
   ],
   "bounced_emails": [],
   "replied_emails": [],
@@ -103,7 +105,12 @@
       "domain": "farseer.space",
       "email": "shane98c@gmail.com",
       "sent_date": "2026-12-10T23:24:32.800096+00:00"
+    },
+    {
+      "domain": "denarika.app",
+      "email": "support@denarika.app",
+      "sent_date": "2026-12-11T15:39:40.391785+00:00"
     }
   ],
-  "updated_at": "2026-12-10T23:24:32.800191+00:00"
+  "updated_at": "2026-12-11T15:39:40.391873+00:00"
 }
