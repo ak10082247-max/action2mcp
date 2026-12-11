@@ -1,5 +1,5 @@
 {
-  "cursor": 48,
+  "cursor": 62,
   "contacted_domains": [
     "maidavaledentist.co.uk",
     "aerodentistry.com",
@@ -84,7 +84,11 @@
     "eyeonoptical.com",
     "lathomroadmedicalcentre.co.uk",
     "physiotherapyinbristol.co.uk",
-    "goatmanandbatham.com"
+    "goatmanandbatham.com",
+    "russakplus.com",
+    "obgynecologistnyc.com",
+    "anissaanastdmd.com",
+    "urbansmileschicago.com"
   ],
   "contacted_emails": [
     "info@maidavaledentist.co.uk",
@@ -170,7 +174,11 @@
     "info@eyeonoptical.com",
     "newccg.lathom.patients@nhs.net",
     "info@pennyporter.co.uk",
-    "reception@goatmanandbatham.com"
+    "reception@goatmanandbatham.com",
+    "info@russakdermatology.com",
+    "info@obgynecologistnyc.com",
+    "anissaanastdmd@gmail.com",
+    "wickerpark@urbansmileschicago.com"
   ],
   "history": [
     {
@@ -748,9 +756,29 @@
       "domain": "goatmanandbatham.com",
       "email": "reception@goatmanandbatham.com",
       "sent_date": "2026-12-11T00:04:00.133652+00:00"
+    },
+    {
+      "domain": "russakplus.com",
+      "email": "info@russakdermatology.com",
+      "sent_date": "2026-12-11T16:25:04.740723+00:00"
+    },
+    {
+      "domain": "obgynecologistnyc.com",
+      "email": "info@obgynecologistnyc.com",
+      "sent_date": "2026-12-11T16:25:10.536732+00:00"
+    },
+    {
+      "domain": "anissaanastdmd.com",
+      "email": "anissaanastdmd@gmail.com",
+      "sent_date": "2026-12-11T16:25:16.628896+00:00"
+    },
+    {
+      "domain": "urbansmileschicago.com",
+      "email": "wickerpark@urbansmileschicago.com",
+      "sent_date": "2026-12-11T16:25:22.391674+00:00"
     }
   ],
-  "updated_at": "2026-12-11T00:04:05.867076+00:00",
+  "updated_at": "2026-12-11T16:25:22.391761+00:00",
   "bounced_emails": [
     "bpc@mbchc.com",
     "info@coloradohearing.net",
