@@ -104,7 +104,9 @@
     {
       "domain": "farseer.space",
       "email": "shane98c@gmail.com",
-      "sent_date": "2026-12-10T23:24:32.800096+00:00"
+      "sent_date": "2026-12-10T23:24:32.800096+00:00",
+      "followup_sent": true,
+      "followup_sent_at": "2026-12-13T04:50:47.497604+00:00"
     },
     {
       "domain": "denarika.app",
@@ -112,5 +114,5 @@
       "sent_date": "2026-12-11T15:39:40.391785+00:00"
     }
   ],
-  "updated_at": "2026-12-11T15:39:40.391873+00:00"
+  "updated_at": "2026-12-13T04:50:48.296841+00:00"
 }
