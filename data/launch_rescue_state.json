@@ -11,7 +11,9 @@
     "speicherstadt.org",
     "portfolio-project-nu-sage.vercel.app",
     "farseer.space",
-    "denarika.app"
+    "denarika.app",
+    "lunaar.online",
+    "g-z-arena.github.io"
   ],
   "contacted_emails": [
     "yugakhans@gmail.com",
@@ -25,7 +27,9 @@
     "tristanteufel@googlemail.com",
     "muddasaralighafoor@gmail.com",
     "shane98c@gmail.com",
-    "support@denarika.app"
+    "support@denarika.app",
+    "hello@lunaar.online",
+    "opaidamazed@gmail.com"
   ],
   "bounced_emails": [],
   "replied_emails": [],
@@ -111,8 +115,20 @@
     {
       "domain": "denarika.app",
       "email": "support@denarika.app",
-      "sent_date": "2026-12-11T15:39:40.391785+00:00"
+      "sent_date": "2026-12-11T15:39:40.391785+00:00",
+      "followup_sent": true,
+      "followup_sent_at": "2026-12-13T22:09:12.487260+00:00"
+    },
+    {
+      "domain": "lunaar.online",
+      "email": "hello@lunaar.online",
+      "sent_date": "2026-12-13T22:09:01.398374+00:00"
+    },
+    {
+      "domain": "g-z-arena.github.io",
+      "email": "opaidamazed@gmail.com",
+      "sent_date": "2026-12-13T22:09:07.486600+00:00"
     }
   ],
-  "updated_at": "2026-12-13T04:50:48.296841+00:00"
+  "updated_at": "2026-12-13T22:09:13.980286+00:00"
 }
