@@ -1,5 +1,5 @@
 {
-  "cursor": 90,
+  "cursor": 104,
   "contacted_domains": [
     "maidavaledentist.co.uk",
     "aerodentistry.com",
@@ -768,22 +768,30 @@
     {
       "domain": "russakplus.com",
       "email": "info@russakdermatology.com",
-      "sent_date": "2026-12-11T16:25:04.740723+00:00"
+      "sent_date": "2026-12-11T16:25:04.740723+00:00",
+      "followup_sent": true,
+      "followup_sent_at": "2026-12-13T22:49:42.429841+00:00"
     },
     {
       "domain": "obgynecologistnyc.com",
       "email": "info@obgynecologistnyc.com",
-      "sent_date": "2026-12-11T16:25:10.536732+00:00"
+      "sent_date": "2026-12-11T16:25:10.536732+00:00",
+      "followup_sent": true,
+      "followup_sent_at": "2026-12-13T22:49:42.429841+00:00"
     },
     {
       "domain": "anissaanastdmd.com",
       "email": "anissaanastdmd@gmail.com",
-      "sent_date": "2026-12-11T16:25:16.628896+00:00"
+      "sent_date": "2026-12-11T16:25:16.628896+00:00",
+      "followup_sent": true,
+      "followup_sent_at": "2026-12-13T22:49:42.429841+00:00"
     },
     {
       "domain": "urbansmileschicago.com",
       "email": "wickerpark@urbansmileschicago.com",
-      "sent_date": "2026-12-11T16:25:22.391674+00:00"
+      "sent_date": "2026-12-11T16:25:22.391674+00:00",
+      "followup_sent": true,
+      "followup_sent_at": "2026-12-13T22:49:42.429841+00:00"
     },
     {
       "domain": "a2dental.ca",
@@ -796,7 +804,7 @@
       "sent_date": "2026-12-13T05:12:52.753968+00:00"
     }
   ],
-  "updated_at": "2026-12-13T05:12:58.789536+00:00",
+  "updated_at": "2026-12-13T22:49:57.637870+00:00",
   "bounced_emails": [
     "bpc@mbchc.com",
     "info@coloradohearing.net",
