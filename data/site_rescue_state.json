@@ -1,5 +1,5 @@
 {
-  "cursor": 104,
+  "cursor": 118,
   "contacted_domains": [
     "maidavaledentist.co.uk",
     "aerodentistry.com",
@@ -90,7 +90,8 @@
     "anissaanastdmd.com",
     "urbansmileschicago.com",
     "a2dental.ca",
-    "daybreakdentalcare.com"
+    "daybreakdentalcare.com",
+    "urbansmiles.com"
   ],
   "contacted_emails": [
     "info@maidavaledentist.co.uk",
@@ -182,7 +183,8 @@
     "anissaanastdmd@gmail.com",
     "wickerpark@urbansmileschicago.com",
     "info@a2dental.ca",
-    "admin@daybreakdentalcare.com"
+    "admin@daybreakdentalcare.com",
+    "seattle@urbansmiles.com"
   ],
   "history": [
     {
@@ -796,15 +798,22 @@
     {
       "domain": "a2dental.ca",
       "email": "info@a2dental.ca",
-      "sent_date": "2026-12-12T10:07:45.628050+00:00"
+      "sent_date": "2026-12-12T10:07:45.628050+00:00",
+      "followup_sent": true,
+      "followup_sent_at": "2026-12-14T15:36:32.384842+00:00"
     },
     {
       "domain": "daybreakdentalcare.com",
       "email": "admin@daybreakdentalcare.com",
       "sent_date": "2026-12-13T05:12:52.753968+00:00"
+    },
+    {
+      "domain": "urbansmiles.com",
+      "email": "seattle@urbansmiles.com",
+      "sent_date": "2026-12-14T15:36:27.383440+00:00"
     }
   ],
-  "updated_at": "2026-12-13T22:49:57.637870+00:00",
+  "updated_at": "2026-12-14T15:36:32.837690+00:00",
   "bounced_emails": [
     "bpc@mbchc.com",
     "info@coloradohearing.net",
