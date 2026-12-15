@@ -13,7 +13,9 @@
     "farseer.space",
     "denarika.app",
     "lunaar.online",
-    "g-z-arena.github.io"
+    "g-z-arena.github.io",
+    "horavell.app",
+    "halogenhq.dev"
   ],
   "contacted_emails": [
     "yugakhans@gmail.com",
@@ -29,7 +31,9 @@
     "shane98c@gmail.com",
     "support@denarika.app",
     "hello@lunaar.online",
-    "opaidamazed@gmail.com"
+    "opaidamazed@gmail.com",
+    "support@horavell.app",
+    "datlechin@gmail.com"
   ],
   "bounced_emails": [],
   "replied_emails": [],
@@ -128,7 +132,17 @@
       "domain": "g-z-arena.github.io",
       "email": "opaidamazed@gmail.com",
       "sent_date": "2026-12-13T22:09:07.486600+00:00"
+    },
+    {
+      "domain": "horavell.app",
+      "email": "support@horavell.app",
+      "sent_date": "2026-12-15T14:20:53.295439+00:00"
+    },
+    {
+      "domain": "halogenhq.dev",
+      "email": "datlechin@gmail.com",
+      "sent_date": "2026-12-15T14:20:58.907495+00:00"
     }
   ],
-  "updated_at": "2026-12-13T22:09:13.980286+00:00"
+  "updated_at": "2026-12-15T14:20:58.907572+00:00"
 }
