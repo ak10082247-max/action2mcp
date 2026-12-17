@@ -1,5 +1,5 @@
 {
-  "cursor": 54,
+  "cursor": 68,
   "contacted_domains": [
     "maidavaledentist.co.uk",
     "aerodentistry.com",
@@ -92,7 +92,9 @@
     "a2dental.ca",
     "daybreakdentalcare.com",
     "urbansmiles.com",
-    "haymarketdental.com"
+    "haymarketdental.com",
+    "chicagoivsolution.com",
+    "kraffeye.com"
   ],
   "contacted_emails": [
     "info@maidavaledentist.co.uk",
@@ -186,7 +188,9 @@
     "info@a2dental.ca",
     "admin@daybreakdentalcare.com",
     "seattle@urbansmiles.com",
-    "info@haymarketdental.com"
+    "info@haymarketdental.com",
+    "info@chicagoivsolution.com",
+    "info@kraffeye.com"
   ],
   "history": [
     {
@@ -822,9 +826,19 @@
       "domain": "haymarketdental.com",
       "email": "info@haymarketdental.com",
       "sent_date": "2026-12-17T07:15:26.714801+00:00"
+    },
+    {
+      "domain": "chicagoivsolution.com",
+      "email": "info@chicagoivsolution.com",
+      "sent_date": "2026-12-17T18:24:51.321861+00:00"
+    },
+    {
+      "domain": "kraffeye.com",
+      "email": "info@kraffeye.com",
+      "sent_date": "2026-12-17T18:24:57.324101+00:00"
     }
   ],
-  "updated_at": "2026-12-17T07:15:26.714877+00:00",
+  "updated_at": "2026-12-17T18:24:57.324182+00:00",
   "bounced_emails": [
     "bpc@mbchc.com",
     "info@coloradohearing.net",
