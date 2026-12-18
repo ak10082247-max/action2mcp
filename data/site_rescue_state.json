@@ -1,5 +1,5 @@
 {
-  "cursor": 96,
+  "cursor": 110,
   "contacted_domains": [
     "maidavaledentist.co.uk",
     "aerodentistry.com",
@@ -99,7 +99,8 @@
     "polardental.com",
     "bathurstdupont.com",
     "upperbeachhealth.com",
-    "stclairveterinary.com"
+    "stclairveterinary.com",
+    "toniceyecare.com"
   ],
   "contacted_emails": [
     "info@maidavaledentist.co.uk",
@@ -200,7 +201,8 @@
     "support@unityeventsolutions.com",
     "info@bathurstdupont.com",
     "info@upperbeachhealth.com",
-    "thevets@bellnet.ca"
+    "thevets@bellnet.ca",
+    "info@toniceyecare.com"
   ],
   "history": [
     {
@@ -871,9 +873,14 @@
       "domain": "stclairveterinary.com",
       "email": "thevets@bellnet.ca",
       "sent_date": "2026-12-18T06:32:57.367440+00:00"
+    },
+    {
+      "domain": "toniceyecare.com",
+      "email": "info@toniceyecare.com",
+      "sent_date": "2026-12-18T13:49:12.996865+00:00"
     }
   ],
-  "updated_at": "2026-12-18T06:32:57.367544+00:00",
+  "updated_at": "2026-12-18T13:49:12.996961+00:00",
   "bounced_emails": [
     "bpc@mbchc.com",
     "info@coloradohearing.net",
