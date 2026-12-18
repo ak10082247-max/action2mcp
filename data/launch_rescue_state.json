@@ -158,13 +158,17 @@
     {
       "domain": "grahamwahlberg.com",
       "email": "graham.wahlberg@gmail.com",
-      "sent_date": "2026-12-16T08:47:30.861950+00:00"
+      "sent_date": "2026-12-16T08:47:30.861950+00:00",
+      "followup_sent": true,
+      "followup_sent_at": "2026-12-18T13:15:01.002781+00:00"
     },
     {
       "domain": "os.creativedevelopment.systems",
       "email": "hello@creativedevelopment.systems",
-      "sent_date": "2026-12-16T08:47:36.772007+00:00"
+      "sent_date": "2026-12-16T08:47:36.772007+00:00",
+      "followup_sent": true,
+      "followup_sent_at": "2026-12-18T13:15:01.002781+00:00"
     }
   ],
-  "updated_at": "2026-12-17T22:25:51.335984+00:00"
+  "updated_at": "2026-12-18T13:15:06.923611+00:00"
 }
