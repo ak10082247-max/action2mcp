@@ -1,5 +1,5 @@
 {
-  "cursor": 82,
+  "cursor": 96,
   "contacted_domains": [
     "maidavaledentist.co.uk",
     "aerodentistry.com",
@@ -95,7 +95,11 @@
     "haymarketdental.com",
     "chicagoivsolution.com",
     "kraffeye.com",
-    "sawtellefamilydental.com"
+    "sawtellefamilydental.com",
+    "polardental.com",
+    "bathurstdupont.com",
+    "upperbeachhealth.com",
+    "stclairveterinary.com"
   ],
   "contacted_emails": [
     "info@maidavaledentist.co.uk",
@@ -192,7 +196,11 @@
     "info@haymarketdental.com",
     "info@chicagoivsolution.com",
     "info@kraffeye.com",
-    "sawtellefamilydental@gmail.com"
+    "sawtellefamilydental@gmail.com",
+    "support@unityeventsolutions.com",
+    "info@bathurstdupont.com",
+    "info@upperbeachhealth.com",
+    "thevets@bellnet.ca"
   ],
   "history": [
     {
@@ -843,9 +851,29 @@
       "domain": "sawtellefamilydental.com",
       "email": "sawtellefamilydental@gmail.com",
       "sent_date": "2026-12-17T22:47:21.425825+00:00"
+    },
+    {
+      "domain": "polardental.com",
+      "email": "support@unityeventsolutions.com",
+      "sent_date": "2026-12-18T06:32:40.012000+00:00"
+    },
+    {
+      "domain": "bathurstdupont.com",
+      "email": "info@bathurstdupont.com",
+      "sent_date": "2026-12-18T06:32:45.762911+00:00"
+    },
+    {
+      "domain": "upperbeachhealth.com",
+      "email": "info@upperbeachhealth.com",
+      "sent_date": "2026-12-18T06:32:51.660009+00:00"
+    },
+    {
+      "domain": "stclairveterinary.com",
+      "email": "thevets@bellnet.ca",
+      "sent_date": "2026-12-18T06:32:57.367440+00:00"
     }
   ],
-  "updated_at": "2026-12-17T22:47:21.425912+00:00",
+  "updated_at": "2026-12-18T06:32:57.367544+00:00",
   "bounced_emails": [
     "bpc@mbchc.com",
     "info@coloradohearing.net",
