@@ -1,5 +1,5 @@
 {
-  "cursor": 110,
+  "cursor": 4,
   "contacted_domains": [
     "maidavaledentist.co.uk",
     "aerodentistry.com",
@@ -100,7 +100,11 @@
     "bathurstdupont.com",
     "upperbeachhealth.com",
     "stclairveterinary.com",
-    "toniceyecare.com"
+    "toniceyecare.com",
+    "revivesmilesdental.com",
+    "boyercc.org",
+    "mendseattle.com",
+    "smilesolutionslondon.co.uk"
   ],
   "contacted_emails": [
     "info@maidavaledentist.co.uk",
@@ -202,7 +206,11 @@
     "info@bathurstdupont.com",
     "info@upperbeachhealth.com",
     "thevets@bellnet.ca",
-    "info@toniceyecare.com"
+    "info@toniceyecare.com",
+    "admin@revivesmilesdentistry.com",
+    "info@boyercc.org",
+    "begin@mendseattle.com",
+    "info@smilesolutionslondon.co.uk"
   ],
   "history": [
     {
@@ -878,9 +886,29 @@
       "domain": "toniceyecare.com",
       "email": "info@toniceyecare.com",
       "sent_date": "2026-12-18T13:49:12.996865+00:00"
+    },
+    {
+      "domain": "revivesmilesdental.com",
+      "email": "admin@revivesmilesdentistry.com",
+      "sent_date": "2026-12-18T22:45:48.479468+00:00"
+    },
+    {
+      "domain": "boyercc.org",
+      "email": "info@boyercc.org",
+      "sent_date": "2026-12-18T22:45:54.099664+00:00"
+    },
+    {
+      "domain": "mendseattle.com",
+      "email": "begin@mendseattle.com",
+      "sent_date": "2026-12-18T22:45:59.742206+00:00"
+    },
+    {
+      "domain": "smilesolutionslondon.co.uk",
+      "email": "info@smilesolutionslondon.co.uk",
+      "sent_date": "2026-12-18T22:46:05.524216+00:00"
     }
   ],
-  "updated_at": "2026-12-18T13:49:12.996961+00:00",
+  "updated_at": "2026-12-18T22:46:05.524307+00:00",
   "bounced_emails": [
     "bpc@mbchc.com",
     "info@coloradohearing.net",
