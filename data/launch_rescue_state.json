@@ -17,7 +17,8 @@
     "horavell.app",
     "halogenhq.dev",
     "grahamwahlberg.com",
-    "os.creativedevelopment.systems"
+    "os.creativedevelopment.systems",
+    "teika-yen.github.io"
   ],
   "contacted_emails": [
     "yugakhans@gmail.com",
@@ -37,7 +38,8 @@
     "support@horavell.app",
     "datlechin@gmail.com",
     "graham.wahlberg@gmail.com",
-    "hello@creativedevelopment.systems"
+    "hello@creativedevelopment.systems",
+    "teika.yen@gmail.com"
   ],
   "bounced_emails": [],
   "replied_emails": [],
@@ -168,7 +170,12 @@
       "sent_date": "2026-12-16T08:47:36.772007+00:00",
       "followup_sent": true,
       "followup_sent_at": "2026-12-18T13:15:01.002781+00:00"
+    },
+    {
+      "domain": "teika-yen.github.io",
+      "email": "teika.yen@gmail.com",
+      "sent_date": "2026-12-18T22:22:17.983182+00:00"
     }
   ],
-  "updated_at": "2026-12-18T13:15:06.923611+00:00"
+  "updated_at": "2026-12-18T22:22:17.983274+00:00"
 }
