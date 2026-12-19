@@ -18,7 +18,8 @@
     "halogenhq.dev",
     "grahamwahlberg.com",
     "os.creativedevelopment.systems",
-    "teika-yen.github.io"
+    "teika-yen.github.io",
+    "ghostless.whitebeach-f6053e4d.centralindia.azurecontainerapps.io"
   ],
   "contacted_emails": [
     "yugakhans@gmail.com",
@@ -39,7 +40,8 @@
     "datlechin@gmail.com",
     "graham.wahlberg@gmail.com",
     "hello@creativedevelopment.systems",
-    "teika.yen@gmail.com"
+    "teika.yen@gmail.com",
+    "harshkedia600@gmail.com"
   ],
   "bounced_emails": [],
   "replied_emails": [],
@@ -175,7 +177,12 @@
       "domain": "teika-yen.github.io",
       "email": "teika.yen@gmail.com",
       "sent_date": "2026-12-18T22:22:17.983182+00:00"
+    },
+    {
+      "domain": "ghostless.whitebeach-f6053e4d.centralindia.azurecontainerapps.io",
+      "email": "harshkedia600@gmail.com",
+      "sent_date": "2026-12-19T21:37:59.653046+00:00"
     }
   ],
-  "updated_at": "2026-12-18T22:22:17.983274+00:00"
+  "updated_at": "2026-12-19T21:37:59.653127+00:00"
 }
