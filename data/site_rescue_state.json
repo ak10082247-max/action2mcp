@@ -1,5 +1,5 @@
 {
-  "cursor": 32,
+  "cursor": 46,
   "contacted_domains": [
     "maidavaledentist.co.uk",
     "aerodentistry.com",
@@ -105,7 +105,8 @@
     "boyercc.org",
     "mendseattle.com",
     "smilesolutionslondon.co.uk",
-    "pauseandcohealthcare.com"
+    "pauseandcohealthcare.com",
+    "pilrigdentalpractice.co.uk"
   ],
   "contacted_emails": [
     "info@maidavaledentist.co.uk",
@@ -212,7 +213,8 @@
     "info@boyercc.org",
     "begin@mendseattle.com",
     "info@smilesolutionslondon.co.uk",
-    "info@pauseandcohealthcare.com"
+    "info@pauseandcohealthcare.com",
+    "pilrigdental@btconnect.com"
   ],
   "history": [
     {
@@ -854,7 +856,9 @@
     {
       "domain": "chicagoivsolution.com",
       "email": "info@chicagoivsolution.com",
-      "sent_date": "2026-12-17T18:24:51.321861+00:00"
+      "sent_date": "2026-12-17T18:24:51.321861+00:00",
+      "followup_sent": true,
+      "followup_sent_at": "2026-12-19T22:05:54.887562+00:00"
     },
     {
       "domain": "kraffeye.com",
@@ -915,9 +919,14 @@
       "domain": "pauseandcohealthcare.com",
       "email": "info@pauseandcohealthcare.com",
       "sent_date": "2026-12-19T13:12:38.560260+00:00"
+    },
+    {
+      "domain": "pilrigdentalpractice.co.uk",
+      "email": "pilrigdental@btconnect.com",
+      "sent_date": "2026-12-19T22:05:49.886313+00:00"
     }
   ],
-  "updated_at": "2026-12-19T13:12:44.360979+00:00",
+  "updated_at": "2026-12-19T22:05:55.558251+00:00",
   "bounced_emails": [
     "bpc@mbchc.com",
     "info@coloradohearing.net",
