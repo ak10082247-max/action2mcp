@@ -1,5 +1,5 @@
 {
-  "cursor": 46,
+  "cursor": 60,
   "contacted_domains": [
     "maidavaledentist.co.uk",
     "aerodentistry.com",
@@ -106,7 +106,11 @@
     "mendseattle.com",
     "smilesolutionslondon.co.uk",
     "pauseandcohealthcare.com",
-    "pilrigdentalpractice.co.uk"
+    "pilrigdentalpractice.co.uk",
+    "nycpediatricdentist.com",
+    "citymd.com",
+    "manhattandermatologistsnyc.com",
+    "labiaplastynewyorkcity.com"
   ],
   "contacted_emails": [
     "info@maidavaledentist.co.uk",
@@ -214,7 +218,11 @@
     "begin@mendseattle.com",
     "info@smilesolutionslondon.co.uk",
     "info@pauseandcohealthcare.com",
-    "pilrigdental@btconnect.com"
+    "pilrigdental@btconnect.com",
+    "info@nycpediatricdentist.com",
+    "info@citymd.net",
+    "info@manhattandermatologistsnyc.com",
+    "hello@labiaplastynewyorkcity.com"
   ],
   "history": [
     {
@@ -868,7 +876,9 @@
     {
       "domain": "sawtellefamilydental.com",
       "email": "sawtellefamilydental@gmail.com",
-      "sent_date": "2026-12-17T22:47:21.425825+00:00"
+      "sent_date": "2026-12-17T22:47:21.425825+00:00",
+      "followup_sent": true,
+      "followup_sent_at": "2026-12-20T06:15:40.797063+00:00"
     },
     {
       "domain": "polardental.com",
@@ -924,9 +934,29 @@
       "domain": "pilrigdentalpractice.co.uk",
       "email": "pilrigdental@btconnect.com",
       "sent_date": "2026-12-19T22:05:49.886313+00:00"
+    },
+    {
+      "domain": "nycpediatricdentist.com",
+      "email": "info@nycpediatricdentist.com",
+      "sent_date": "2026-12-20T06:15:18.160841+00:00"
+    },
+    {
+      "domain": "citymd.com",
+      "email": "info@citymd.net",
+      "sent_date": "2026-12-20T06:15:24.041047+00:00"
+    },
+    {
+      "domain": "manhattandermatologistsnyc.com",
+      "email": "info@manhattandermatologistsnyc.com",
+      "sent_date": "2026-12-20T06:15:29.944408+00:00"
+    },
+    {
+      "domain": "labiaplastynewyorkcity.com",
+      "email": "hello@labiaplastynewyorkcity.com",
+      "sent_date": "2026-12-20T06:15:35.794683+00:00"
     }
   ],
-  "updated_at": "2026-12-19T22:05:55.558251+00:00",
+  "updated_at": "2026-12-20T06:15:41.653577+00:00",
   "bounced_emails": [
     "bpc@mbchc.com",
     "info@coloradohearing.net",
