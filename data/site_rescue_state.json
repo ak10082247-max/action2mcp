@@ -1,5 +1,5 @@
 {
-  "cursor": 60,
+  "cursor": 74,
   "contacted_domains": [
     "maidavaledentist.co.uk",
     "aerodentistry.com",
@@ -110,7 +110,9 @@
     "nycpediatricdentist.com",
     "citymd.com",
     "manhattandermatologistsnyc.com",
-    "labiaplastynewyorkcity.com"
+    "labiaplastynewyorkcity.com",
+    "nobeldds.com",
+    "bespoketreatment.com"
   ],
   "contacted_emails": [
     "info@maidavaledentist.co.uk",
@@ -222,7 +224,9 @@
     "info@nycpediatricdentist.com",
     "info@citymd.net",
     "info@manhattandermatologistsnyc.com",
-    "hello@labiaplastynewyorkcity.com"
+    "hello@labiaplastynewyorkcity.com",
+    "nobel.dds@gmail.com",
+    "info@tmsbrainhealth.com"
   ],
   "history": [
     {
@@ -883,22 +887,30 @@
     {
       "domain": "polardental.com",
       "email": "support@unityeventsolutions.com",
-      "sent_date": "2026-12-18T06:32:40.012000+00:00"
+      "sent_date": "2026-12-18T06:32:40.012000+00:00",
+      "followup_sent": true,
+      "followup_sent_at": "2026-12-20T13:16:19.054148+00:00"
     },
     {
       "domain": "bathurstdupont.com",
       "email": "info@bathurstdupont.com",
-      "sent_date": "2026-12-18T06:32:45.762911+00:00"
+      "sent_date": "2026-12-18T06:32:45.762911+00:00",
+      "followup_sent": true,
+      "followup_sent_at": "2026-12-20T13:16:19.054148+00:00"
     },
     {
       "domain": "upperbeachhealth.com",
       "email": "info@upperbeachhealth.com",
-      "sent_date": "2026-12-18T06:32:51.660009+00:00"
+      "sent_date": "2026-12-18T06:32:51.660009+00:00",
+      "followup_sent": true,
+      "followup_sent_at": "2026-12-20T13:16:19.054148+00:00"
     },
     {
       "domain": "stclairveterinary.com",
       "email": "thevets@bellnet.ca",
-      "sent_date": "2026-12-18T06:32:57.367440+00:00"
+      "sent_date": "2026-12-18T06:32:57.367440+00:00",
+      "followup_sent": true,
+      "followup_sent_at": "2026-12-20T13:16:19.054148+00:00"
     },
     {
       "domain": "toniceyecare.com",
@@ -954,9 +966,19 @@
       "domain": "labiaplastynewyorkcity.com",
       "email": "hello@labiaplastynewyorkcity.com",
       "sent_date": "2026-12-20T06:15:35.794683+00:00"
+    },
+    {
+      "domain": "nobeldds.com",
+      "email": "nobel.dds@gmail.com",
+      "sent_date": "2026-12-20T13:16:08.326024+00:00"
+    },
+    {
+      "domain": "bespoketreatment.com",
+      "email": "info@tmsbrainhealth.com",
+      "sent_date": "2026-12-20T13:16:14.053073+00:00"
     }
   ],
-  "updated_at": "2026-12-20T06:15:41.653577+00:00",
+  "updated_at": "2026-12-20T13:16:33.973349+00:00",
   "bounced_emails": [
     "bpc@mbchc.com",
     "info@coloradohearing.net",
