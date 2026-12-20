@@ -1,5 +1,5 @@
 {
-  "cursor": 74,
+  "cursor": 88,
   "contacted_domains": [
     "maidavaledentist.co.uk",
     "aerodentistry.com",
@@ -915,7 +915,9 @@
     {
       "domain": "toniceyecare.com",
       "email": "info@toniceyecare.com",
-      "sent_date": "2026-12-18T13:49:12.996865+00:00"
+      "sent_date": "2026-12-18T13:49:12.996865+00:00",
+      "followup_sent": true,
+      "followup_sent_at": "2026-12-20T22:20:13.966772+00:00"
     },
     {
       "domain": "revivesmilesdental.com",
@@ -978,7 +980,7 @@
       "sent_date": "2026-12-20T13:16:14.053073+00:00"
     }
   ],
-  "updated_at": "2026-12-20T13:16:33.973349+00:00",
+  "updated_at": "2026-12-20T22:20:15.102050+00:00",
   "bounced_emails": [
     "bpc@mbchc.com",
     "info@coloradohearing.net",
