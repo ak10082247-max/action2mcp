@@ -20,7 +20,8 @@
     "os.creativedevelopment.systems",
     "teika-yen.github.io",
     "ghostless.whitebeach-f6053e4d.centralindia.azurecontainerapps.io",
-    "socialboosterup.com"
+    "socialboosterup.com",
+    "aiunderstanding.org"
   ],
   "contacted_emails": [
     "yugakhans@gmail.com",
@@ -43,7 +44,8 @@
     "hello@creativedevelopment.systems",
     "teika.yen@gmail.com",
     "harshkedia600@gmail.com",
-    "support@socialboosterup.com"
+    "support@socialboosterup.com",
+    "info@aiunderstanding.org"
   ],
   "bounced_emails": [],
   "replied_emails": [],
@@ -189,7 +191,12 @@
       "domain": "socialboosterup.com",
       "email": "support@socialboosterup.com",
       "sent_date": "2026-12-20T05:33:13.927931+00:00"
+    },
+    {
+      "domain": "aiunderstanding.org",
+      "email": "info@aiunderstanding.org",
+      "sent_date": "2026-12-20T21:52:49.349327+00:00"
     }
   ],
-  "updated_at": "2026-12-20T05:33:13.928023+00:00"
+  "updated_at": "2026-12-20T21:52:49.349412+00:00"
 }
