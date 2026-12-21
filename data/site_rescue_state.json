@@ -1,5 +1,5 @@
 {
-  "cursor": 102,
+  "cursor": 116,
   "contacted_domains": [
     "maidavaledentist.co.uk",
     "aerodentistry.com",
@@ -116,7 +116,8 @@
     "416sleepdentistry.ca",
     "reconnect.on.ca",
     "1clinic.ca",
-    "miamibeachds.com"
+    "miamibeachds.com",
+    "happyteethballard.com"
   ],
   "contacted_emails": [
     "info@maidavaledentist.co.uk",
@@ -234,7 +235,8 @@
     "info@416sleepdentistry.ca",
     "contact@reconnect.on.ca",
     "health@1clinic.ca",
-    "info@miamibeachds.com"
+    "info@miamibeachds.com",
+    "happyteethballard@gmail.com"
   ],
   "history": [
     {
@@ -958,7 +960,9 @@
     {
       "domain": "pauseandcohealthcare.com",
       "email": "info@pauseandcohealthcare.com",
-      "sent_date": "2026-12-19T13:12:38.560260+00:00"
+      "sent_date": "2026-12-19T13:12:38.560260+00:00",
+      "followup_sent": true,
+      "followup_sent_at": "2026-12-21T21:40:48.469819+00:00"
     },
     {
       "domain": "pilrigdentalpractice.co.uk",
@@ -1014,9 +1018,14 @@
       "domain": "miamibeachds.com",
       "email": "info@miamibeachds.com",
       "sent_date": "2026-12-21T07:14:29.692752+00:00"
+    },
+    {
+      "domain": "happyteethballard.com",
+      "email": "happyteethballard@gmail.com",
+      "sent_date": "2026-12-21T21:40:43.468521+00:00"
     }
   ],
-  "updated_at": "2026-12-21T07:14:50.186167+00:00",
+  "updated_at": "2026-12-21T21:40:49.388131+00:00",
   "bounced_emails": [
     "bpc@mbchc.com",
     "info@coloradohearing.net",
