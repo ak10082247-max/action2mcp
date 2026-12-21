@@ -180,7 +180,9 @@
     {
       "domain": "teika-yen.github.io",
       "email": "teika.yen@gmail.com",
-      "sent_date": "2026-12-18T22:22:17.983182+00:00"
+      "sent_date": "2026-12-18T22:22:17.983182+00:00",
+      "followup_sent": true,
+      "followup_sent_at": "2026-12-21T06:09:06.000291+00:00"
     },
     {
       "domain": "ghostless.whitebeach-f6053e4d.centralindia.azurecontainerapps.io",
@@ -198,5 +200,5 @@
       "sent_date": "2026-12-20T21:52:49.349327+00:00"
     }
   ],
-  "updated_at": "2026-12-20T21:52:49.349412+00:00"
+  "updated_at": "2026-12-21T06:09:07.017843+00:00"
 }
