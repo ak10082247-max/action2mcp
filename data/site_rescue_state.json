@@ -1,5 +1,5 @@
 {
-  "cursor": 88,
+  "cursor": 102,
   "contacted_domains": [
     "maidavaledentist.co.uk",
     "aerodentistry.com",
@@ -112,7 +112,11 @@
     "manhattandermatologistsnyc.com",
     "labiaplastynewyorkcity.com",
     "nobeldds.com",
-    "bespoketreatment.com"
+    "bespoketreatment.com",
+    "416sleepdentistry.ca",
+    "reconnect.on.ca",
+    "1clinic.ca",
+    "miamibeachds.com"
   ],
   "contacted_emails": [
     "info@maidavaledentist.co.uk",
@@ -226,7 +230,11 @@
     "info@manhattandermatologistsnyc.com",
     "hello@labiaplastynewyorkcity.com",
     "nobel.dds@gmail.com",
-    "info@tmsbrainhealth.com"
+    "info@tmsbrainhealth.com",
+    "info@416sleepdentistry.ca",
+    "contact@reconnect.on.ca",
+    "health@1clinic.ca",
+    "info@miamibeachds.com"
   ],
   "history": [
     {
@@ -922,22 +930,30 @@
     {
       "domain": "revivesmilesdental.com",
       "email": "admin@revivesmilesdentistry.com",
-      "sent_date": "2026-12-18T22:45:48.479468+00:00"
+      "sent_date": "2026-12-18T22:45:48.479468+00:00",
+      "followup_sent": true,
+      "followup_sent_at": "2026-12-21T07:14:34.694340+00:00"
     },
     {
       "domain": "boyercc.org",
       "email": "info@boyercc.org",
-      "sent_date": "2026-12-18T22:45:54.099664+00:00"
+      "sent_date": "2026-12-18T22:45:54.099664+00:00",
+      "followup_sent": true,
+      "followup_sent_at": "2026-12-21T07:14:34.694340+00:00"
     },
     {
       "domain": "mendseattle.com",
       "email": "begin@mendseattle.com",
-      "sent_date": "2026-12-18T22:45:59.742206+00:00"
+      "sent_date": "2026-12-18T22:45:59.742206+00:00",
+      "followup_sent": true,
+      "followup_sent_at": "2026-12-21T07:14:34.694340+00:00"
     },
     {
       "domain": "smilesolutionslondon.co.uk",
       "email": "info@smilesolutionslondon.co.uk",
-      "sent_date": "2026-12-18T22:46:05.524216+00:00"
+      "sent_date": "2026-12-18T22:46:05.524216+00:00",
+      "followup_sent": true,
+      "followup_sent_at": "2026-12-21T07:14:34.694340+00:00"
     },
     {
       "domain": "pauseandcohealthcare.com",
@@ -978,9 +994,29 @@
       "domain": "bespoketreatment.com",
       "email": "info@tmsbrainhealth.com",
       "sent_date": "2026-12-20T13:16:14.053073+00:00"
+    },
+    {
+      "domain": "416sleepdentistry.ca",
+      "email": "info@416sleepdentistry.ca",
+      "sent_date": "2026-12-21T07:14:11.866580+00:00"
+    },
+    {
+      "domain": "reconnect.on.ca",
+      "email": "contact@reconnect.on.ca",
+      "sent_date": "2026-12-21T07:14:17.732117+00:00"
+    },
+    {
+      "domain": "1clinic.ca",
+      "email": "health@1clinic.ca",
+      "sent_date": "2026-12-21T07:14:23.781785+00:00"
+    },
+    {
+      "domain": "miamibeachds.com",
+      "email": "info@miamibeachds.com",
+      "sent_date": "2026-12-21T07:14:29.692752+00:00"
     }
   ],
-  "updated_at": "2026-12-20T22:20:15.102050+00:00",
+  "updated_at": "2026-12-21T07:14:50.186167+00:00",
   "bounced_emails": [
     "bpc@mbchc.com",
     "info@coloradohearing.net",
