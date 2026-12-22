@@ -23,7 +23,9 @@
     "socialboosterup.com",
     "aiunderstanding.org",
     "crewchief.cc",
-    "ios.monryte.com"
+    "ios.monryte.com",
+    "mythgramx.github.io",
+    "eigenform.ai"
   ],
   "contacted_emails": [
     "yugakhans@gmail.com",
@@ -49,7 +51,9 @@
     "support@socialboosterup.com",
     "info@aiunderstanding.org",
     "support@crewchief.cc",
-    "support@monryte.com"
+    "support@monryte.com",
+    "mythgramx@gmail.com",
+    "ops@eigenform.ai"
   ],
   "bounced_emails": [],
   "replied_emails": [
@@ -200,7 +204,9 @@
     {
       "domain": "socialboosterup.com",
       "email": "support@socialboosterup.com",
-      "sent_date": "2026-12-20T05:33:13.927931+00:00"
+      "sent_date": "2026-12-20T05:33:13.927931+00:00",
+      "followup_sent": true,
+      "followup_sent_at": "2026-12-22T14:31:18.467409+00:00"
     },
     {
       "domain": "aiunderstanding.org",
@@ -216,8 +222,18 @@
       "domain": "ios.monryte.com",
       "email": "support@monryte.com",
       "sent_date": "2026-12-21T16:01:48.860159+00:00"
+    },
+    {
+      "domain": "mythgramx.github.io",
+      "email": "mythgramx@gmail.com",
+      "sent_date": "2026-12-22T14:31:07.571379+00:00"
+    },
+    {
+      "domain": "eigenform.ai",
+      "email": "ops@eigenform.ai",
+      "sent_date": "2026-12-22T14:31:13.466552+00:00"
     }
   ],
-  "updated_at": "2026-12-22T04:03:15.550595+00:00",
+  "updated_at": "2026-12-22T14:31:19.098782+00:00",
   "post_fix_bounced_emails": []
 }
