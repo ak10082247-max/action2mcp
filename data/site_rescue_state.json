@@ -1,5 +1,5 @@
 {
-  "cursor": 116,
+  "cursor": 10,
   "contacted_domains": [
     "maidavaledentist.co.uk",
     "aerodentistry.com",
@@ -117,7 +117,12 @@
     "reconnect.on.ca",
     "1clinic.ca",
     "miamibeachds.com",
-    "happyteethballard.com"
+    "happyteethballard.com",
+    "inspiredentalcare.co.uk",
+    "topmedicalclinic.co.uk",
+    "circlehealthgroup.co.uk",
+    "mintgallery.co.uk",
+    "ins.org.uk"
   ],
   "contacted_emails": [
     "info@maidavaledentist.co.uk",
@@ -236,7 +241,12 @@
     "contact@reconnect.on.ca",
     "health@1clinic.ca",
     "info@miamibeachds.com",
-    "happyteethballard@gmail.com"
+    "happyteethballard@gmail.com",
+    "info@inspiredentalcare.co.uk",
+    "info@topmedicalclinic.co.uk",
+    "accountquery-bbs@circlehealthgroup.co.uk",
+    "info@mintgallery.co.uk",
+    "admin@ins.org.uk"
   ],
   "history": [
     {
@@ -967,22 +977,30 @@
     {
       "domain": "pilrigdentalpractice.co.uk",
       "email": "pilrigdental@btconnect.com",
-      "sent_date": "2026-12-19T22:05:49.886313+00:00"
+      "sent_date": "2026-12-19T22:05:49.886313+00:00",
+      "followup_sent": true,
+      "followup_sent_at": "2026-12-22T07:31:59.406496+00:00"
     },
     {
       "domain": "nycpediatricdentist.com",
       "email": "info@nycpediatricdentist.com",
-      "sent_date": "2026-12-20T06:15:18.160841+00:00"
+      "sent_date": "2026-12-20T06:15:18.160841+00:00",
+      "followup_sent": true,
+      "followup_sent_at": "2026-12-22T07:31:59.406496+00:00"
     },
     {
       "domain": "citymd.com",
       "email": "info@citymd.net",
-      "sent_date": "2026-12-20T06:15:24.041047+00:00"
+      "sent_date": "2026-12-20T06:15:24.041047+00:00",
+      "followup_sent": true,
+      "followup_sent_at": "2026-12-22T07:31:59.406496+00:00"
     },
     {
       "domain": "manhattandermatologistsnyc.com",
       "email": "info@manhattandermatologistsnyc.com",
-      "sent_date": "2026-12-20T06:15:29.944408+00:00"
+      "sent_date": "2026-12-20T06:15:29.944408+00:00",
+      "followup_sent": true,
+      "followup_sent_at": "2026-12-22T07:31:59.406496+00:00"
     },
     {
       "domain": "labiaplastynewyorkcity.com",
@@ -1023,9 +1041,34 @@
       "domain": "happyteethballard.com",
       "email": "happyteethballard@gmail.com",
       "sent_date": "2026-12-21T21:40:43.468521+00:00"
+    },
+    {
+      "domain": "inspiredentalcare.co.uk",
+      "email": "info@inspiredentalcare.co.uk",
+      "sent_date": "2026-12-22T07:31:31.513228+00:00"
+    },
+    {
+      "domain": "topmedicalclinic.co.uk",
+      "email": "info@topmedicalclinic.co.uk",
+      "sent_date": "2026-12-22T07:31:37.200733+00:00"
+    },
+    {
+      "domain": "circlehealthgroup.co.uk",
+      "email": "accountquery-bbs@circlehealthgroup.co.uk",
+      "sent_date": "2026-12-22T07:31:42.817533+00:00"
+    },
+    {
+      "domain": "mintgallery.co.uk",
+      "email": "info@mintgallery.co.uk",
+      "sent_date": "2026-12-22T07:31:48.491457+00:00"
+    },
+    {
+      "domain": "ins.org.uk",
+      "email": "admin@ins.org.uk",
+      "sent_date": "2026-12-22T07:31:54.404854+00:00"
     }
   ],
-  "updated_at": "2026-12-21T21:40:49.388131+00:00",
+  "updated_at": "2026-12-22T07:32:14.008584+00:00",
   "bounced_emails": [
     "bpc@mbchc.com",
     "info@coloradohearing.net",
