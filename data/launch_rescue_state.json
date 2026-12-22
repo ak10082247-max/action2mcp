@@ -25,7 +25,10 @@
     "crewchief.cc",
     "ios.monryte.com",
     "mythgramx.github.io",
-    "eigenform.ai"
+    "eigenform.ai",
+    "drive.google.com",
+    "amazon.com",
+    "husnexa.pk"
   ],
   "contacted_emails": [
     "yugakhans@gmail.com",
@@ -53,7 +56,10 @@
     "support@crewchief.cc",
     "support@monryte.com",
     "mythgramx@gmail.com",
-    "ops@eigenform.ai"
+    "ops@eigenform.ai",
+    "nitinbansal85.v2.1@gmail.com",
+    "api-services-support@amazon.com",
+    "support@husnexa.pk"
   ],
   "bounced_emails": [],
   "replied_emails": [
@@ -212,7 +218,9 @@
     {
       "domain": "aiunderstanding.org",
       "email": "info@aiunderstanding.org",
-      "sent_date": "2026-12-20T21:52:49.349327+00:00"
+      "sent_date": "2026-12-20T21:52:49.349327+00:00",
+      "followup_sent": true,
+      "followup_sent_at": "2026-12-22T23:29:59.965532+00:00"
     },
     {
       "domain": "crewchief.cc",
@@ -233,8 +241,23 @@
       "domain": "eigenform.ai",
       "email": "ops@eigenform.ai",
       "sent_date": "2026-12-22T14:31:13.466552+00:00"
+    },
+    {
+      "domain": "drive.google.com",
+      "email": "nitinbansal85.v2.1@gmail.com",
+      "sent_date": "2026-12-22T23:29:42.536630+00:00"
+    },
+    {
+      "domain": "amazon.com",
+      "email": "api-services-support@amazon.com",
+      "sent_date": "2026-12-22T23:29:48.866924+00:00"
+    },
+    {
+      "domain": "husnexa.pk",
+      "email": "support@husnexa.pk",
+      "sent_date": "2026-12-22T23:29:54.964740+00:00"
     }
   ],
-  "updated_at": "2026-12-22T18:45:39.492563+00:00",
+  "updated_at": "2026-12-22T23:30:00.941121+00:00",
   "post_fix_bounced_emails": []
 }
