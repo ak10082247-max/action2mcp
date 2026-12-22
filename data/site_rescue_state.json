@@ -1,5 +1,5 @@
 {
-  "cursor": 10,
+  "cursor": 24,
   "contacted_domains": [
     "maidavaledentist.co.uk",
     "aerodentistry.com",
@@ -1005,17 +1005,23 @@
     {
       "domain": "labiaplastynewyorkcity.com",
       "email": "hello@labiaplastynewyorkcity.com",
-      "sent_date": "2026-12-20T06:15:35.794683+00:00"
+      "sent_date": "2026-12-20T06:15:35.794683+00:00",
+      "followup_sent": true,
+      "followup_sent_at": "2026-12-22T19:55:11.097720+00:00"
     },
     {
       "domain": "nobeldds.com",
       "email": "nobel.dds@gmail.com",
-      "sent_date": "2026-12-20T13:16:08.326024+00:00"
+      "sent_date": "2026-12-20T13:16:08.326024+00:00",
+      "followup_sent": true,
+      "followup_sent_at": "2026-12-22T19:55:11.097720+00:00"
     },
     {
       "domain": "bespoketreatment.com",
       "email": "info@tmsbrainhealth.com",
-      "sent_date": "2026-12-20T13:16:14.053073+00:00"
+      "sent_date": "2026-12-20T13:16:14.053073+00:00",
+      "followup_sent": true,
+      "followup_sent_at": "2026-12-22T19:55:11.097720+00:00"
     },
     {
       "domain": "416sleepdentistry.ca",
@@ -1068,7 +1074,7 @@
       "sent_date": "2026-12-22T07:31:54.404854+00:00"
     }
   ],
-  "updated_at": "2026-12-22T11:56:15.052474+00:00",
+  "updated_at": "2026-12-22T19:55:21.558319+00:00",
   "bounced_emails": [
     "bpc@mbchc.com",
     "info@coloradohearing.net",
