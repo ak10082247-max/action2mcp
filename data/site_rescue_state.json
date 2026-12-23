@@ -1,5 +1,5 @@
 {
-  "cursor": 38,
+  "cursor": 52,
   "contacted_domains": [
     "maidavaledentist.co.uk",
     "aerodentistry.com",
@@ -122,7 +122,9 @@
     "topmedicalclinic.co.uk",
     "circlehealthgroup.co.uk",
     "mintgallery.co.uk",
-    "ins.org.uk"
+    "ins.org.uk",
+    "ferryroadfootclinic.co.uk",
+    "brooklynplaza.org"
   ],
   "contacted_emails": [
     "info@maidavaledentist.co.uk",
@@ -246,7 +248,9 @@
     "info@topmedicalclinic.co.uk",
     "accountquery-bbs@circlehealthgroup.co.uk",
     "info@mintgallery.co.uk",
-    "admin@ins.org.uk"
+    "admin@ins.org.uk",
+    "ferryroadfootclinic@yahoo.co.uk",
+    "info@brooklynplaza.org"
   ],
   "history": [
     {
@@ -1026,22 +1030,30 @@
     {
       "domain": "416sleepdentistry.ca",
       "email": "info@416sleepdentistry.ca",
-      "sent_date": "2026-12-21T07:14:11.866580+00:00"
+      "sent_date": "2026-12-21T07:14:11.866580+00:00",
+      "followup_sent": true,
+      "followup_sent_at": "2026-12-23T19:36:35.412041+00:00"
     },
     {
       "domain": "reconnect.on.ca",
       "email": "contact@reconnect.on.ca",
-      "sent_date": "2026-12-21T07:14:17.732117+00:00"
+      "sent_date": "2026-12-21T07:14:17.732117+00:00",
+      "followup_sent": true,
+      "followup_sent_at": "2026-12-23T19:36:35.412041+00:00"
     },
     {
       "domain": "1clinic.ca",
       "email": "health@1clinic.ca",
-      "sent_date": "2026-12-21T07:14:23.781785+00:00"
+      "sent_date": "2026-12-21T07:14:23.781785+00:00",
+      "followup_sent": true,
+      "followup_sent_at": "2026-12-23T19:36:35.412041+00:00"
     },
     {
       "domain": "miamibeachds.com",
       "email": "info@miamibeachds.com",
-      "sent_date": "2026-12-21T07:14:29.692752+00:00"
+      "sent_date": "2026-12-21T07:14:29.692752+00:00",
+      "followup_sent": true,
+      "followup_sent_at": "2026-12-23T19:36:35.412041+00:00"
     },
     {
       "domain": "happyteethballard.com",
@@ -1072,9 +1084,19 @@
       "domain": "ins.org.uk",
       "email": "admin@ins.org.uk",
       "sent_date": "2026-12-22T07:31:54.404854+00:00"
+    },
+    {
+      "domain": "ferryroadfootclinic.co.uk",
+      "email": "ferryroadfootclinic@yahoo.co.uk",
+      "sent_date": "2026-12-23T19:36:24.706561+00:00"
+    },
+    {
+      "domain": "brooklynplaza.org",
+      "email": "info@brooklynplaza.org",
+      "sent_date": "2026-12-23T19:36:30.410713+00:00"
     }
   ],
-  "updated_at": "2026-12-23T07:12:14.016453+00:00",
+  "updated_at": "2026-12-23T19:36:49.915959+00:00",
   "bounced_emails": [
     "bpc@mbchc.com",
     "hello@labiaplastynewyorkcity.com",
