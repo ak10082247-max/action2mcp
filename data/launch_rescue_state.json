@@ -225,12 +225,16 @@
     {
       "domain": "crewchief.cc",
       "email": "support@crewchief.cc",
-      "sent_date": "2026-12-21T16:01:42.976439+00:00"
+      "sent_date": "2026-12-21T16:01:42.976439+00:00",
+      "followup_sent": true,
+      "followup_sent_at": "2026-12-23T23:26:33.544491+00:00"
     },
     {
       "domain": "ios.monryte.com",
       "email": "support@monryte.com",
-      "sent_date": "2026-12-21T16:01:48.860159+00:00"
+      "sent_date": "2026-12-21T16:01:48.860159+00:00",
+      "followup_sent": true,
+      "followup_sent_at": "2026-12-23T23:26:33.544491+00:00"
     },
     {
       "domain": "mythgramx.github.io",
@@ -258,6 +262,6 @@
       "sent_date": "2026-12-22T23:29:54.964740+00:00"
     }
   ],
-  "updated_at": "2026-12-22T23:30:00.941121+00:00",
+  "updated_at": "2026-12-23T23:26:38.969250+00:00",
   "post_fix_bounced_emails": []
 }
