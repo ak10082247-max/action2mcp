@@ -1096,7 +1096,7 @@
       "sent_date": "2026-12-23T19:36:30.410713+00:00"
     }
   ],
-  "updated_at": "2026-12-23T19:36:49.915959+00:00",
+  "updated_at": "2026-12-23T23:38:08.882646+00:00",
   "bounced_emails": [
     "bpc@mbchc.com",
     "hello@labiaplastynewyorkcity.com",
@@ -1106,6 +1106,7 @@
   ],
   "replied_emails": [
     "accountquery-bbs@circlehealthgroup.co.uk",
+    "health@1clinic.ca",
     "info@interbayvet.com"
   ],
   "paid_sales": 0,
