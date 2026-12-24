@@ -239,12 +239,16 @@
     {
       "domain": "mythgramx.github.io",
       "email": "mythgramx@gmail.com",
-      "sent_date": "2026-12-22T14:31:07.571379+00:00"
+      "sent_date": "2026-12-22T14:31:07.571379+00:00",
+      "followup_sent": true,
+      "followup_sent_at": "2026-12-24T19:09:42.865426+00:00"
     },
     {
       "domain": "eigenform.ai",
       "email": "ops@eigenform.ai",
-      "sent_date": "2026-12-22T14:31:13.466552+00:00"
+      "sent_date": "2026-12-22T14:31:13.466552+00:00",
+      "followup_sent": true,
+      "followup_sent_at": "2026-12-24T19:09:42.865426+00:00"
     },
     {
       "domain": "drive.google.com",
@@ -262,6 +266,6 @@
       "sent_date": "2026-12-22T23:29:54.964740+00:00"
     }
   ],
-  "updated_at": "2026-12-23T23:26:38.969250+00:00",
+  "updated_at": "2026-12-24T19:09:48.567194+00:00",
   "post_fix_bounced_emails": []
 }
