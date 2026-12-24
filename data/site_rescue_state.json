@@ -1,5 +1,5 @@
 {
-  "cursor": 66,
+  "cursor": 80,
   "contacted_domains": [
     "maidavaledentist.co.uk",
     "aerodentistry.com",
@@ -125,7 +125,9 @@
     "ins.org.uk",
     "ferryroadfootclinic.co.uk",
     "brooklynplaza.org",
-    "ahd-clinic.business.site"
+    "ahd-clinic.business.site",
+    "yourlaserskincare.com",
+    "drstevenbecker.com"
   ],
   "contacted_emails": [
     "info@maidavaledentist.co.uk",
@@ -252,7 +254,9 @@
     "admin@ins.org.uk",
     "ferryroadfootclinic@yahoo.co.uk",
     "info@brooklynplaza.org",
-    "matthewknorton1@gmail.com"
+    "matthewknorton1@gmail.com",
+    "info@yourlaserskincare.com",
+    "drsgbecker@gmail.com"
   ],
   "history": [
     {
@@ -1067,12 +1071,16 @@
     {
       "domain": "inspiredentalcare.co.uk",
       "email": "info@inspiredentalcare.co.uk",
-      "sent_date": "2026-12-22T07:31:31.513228+00:00"
+      "sent_date": "2026-12-22T07:31:31.513228+00:00",
+      "followup_sent": true,
+      "followup_sent_at": "2026-12-24T19:31:04.817038+00:00"
     },
     {
       "domain": "topmedicalclinic.co.uk",
       "email": "info@topmedicalclinic.co.uk",
-      "sent_date": "2026-12-22T07:31:37.200733+00:00"
+      "sent_date": "2026-12-22T07:31:37.200733+00:00",
+      "followup_sent": true,
+      "followup_sent_at": "2026-12-24T19:31:04.817038+00:00"
     },
     {
       "domain": "circlehealthgroup.co.uk",
@@ -1082,12 +1090,16 @@
     {
       "domain": "mintgallery.co.uk",
       "email": "info@mintgallery.co.uk",
-      "sent_date": "2026-12-22T07:31:48.491457+00:00"
+      "sent_date": "2026-12-22T07:31:48.491457+00:00",
+      "followup_sent": true,
+      "followup_sent_at": "2026-12-24T19:31:04.817038+00:00"
     },
     {
       "domain": "ins.org.uk",
       "email": "admin@ins.org.uk",
-      "sent_date": "2026-12-22T07:31:54.404854+00:00"
+      "sent_date": "2026-12-22T07:31:54.404854+00:00",
+      "followup_sent": true,
+      "followup_sent_at": "2026-12-24T19:31:04.817038+00:00"
     },
     {
       "domain": "ferryroadfootclinic.co.uk",
@@ -1103,9 +1115,19 @@
       "domain": "ahd-clinic.business.site",
       "email": "matthewknorton1@gmail.com",
       "sent_date": "2026-12-24T07:23:58.648207+00:00"
+    },
+    {
+      "domain": "yourlaserskincare.com",
+      "email": "info@yourlaserskincare.com",
+      "sent_date": "2026-12-24T19:30:54.103934+00:00"
+    },
+    {
+      "domain": "drstevenbecker.com",
+      "email": "drsgbecker@gmail.com",
+      "sent_date": "2026-12-24T19:30:59.815695+00:00"
     }
   ],
-  "updated_at": "2026-12-24T12:05:14.133665+00:00",
+  "updated_at": "2026-12-24T19:31:19.984318+00:00",
   "bounced_emails": [
     "bpc@mbchc.com",
     "hello@labiaplastynewyorkcity.com",
