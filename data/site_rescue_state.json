@@ -1,5 +1,5 @@
 {
-  "cursor": 52,
+  "cursor": 66,
   "contacted_domains": [
     "maidavaledentist.co.uk",
     "aerodentistry.com",
@@ -124,7 +124,8 @@
     "mintgallery.co.uk",
     "ins.org.uk",
     "ferryroadfootclinic.co.uk",
-    "brooklynplaza.org"
+    "brooklynplaza.org",
+    "ahd-clinic.business.site"
   ],
   "contacted_emails": [
     "info@maidavaledentist.co.uk",
@@ -250,7 +251,8 @@
     "info@mintgallery.co.uk",
     "admin@ins.org.uk",
     "ferryroadfootclinic@yahoo.co.uk",
-    "info@brooklynplaza.org"
+    "info@brooklynplaza.org",
+    "matthewknorton1@gmail.com"
   ],
   "history": [
     {
@@ -1058,7 +1060,9 @@
     {
       "domain": "happyteethballard.com",
       "email": "happyteethballard@gmail.com",
-      "sent_date": "2026-12-21T21:40:43.468521+00:00"
+      "sent_date": "2026-12-21T21:40:43.468521+00:00",
+      "followup_sent": true,
+      "followup_sent_at": "2026-12-24T07:24:03.652627+00:00"
     },
     {
       "domain": "inspiredentalcare.co.uk",
@@ -1094,9 +1098,14 @@
       "domain": "brooklynplaza.org",
       "email": "info@brooklynplaza.org",
       "sent_date": "2026-12-23T19:36:30.410713+00:00"
+    },
+    {
+      "domain": "ahd-clinic.business.site",
+      "email": "matthewknorton1@gmail.com",
+      "sent_date": "2026-12-24T07:23:58.648207+00:00"
     }
   ],
-  "updated_at": "2026-12-23T23:38:08.882646+00:00",
+  "updated_at": "2026-12-24T07:24:04.383328+00:00",
   "bounced_emails": [
     "bpc@mbchc.com",
     "hello@labiaplastynewyorkcity.com",
