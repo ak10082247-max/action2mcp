@@ -1,5 +1,5 @@
 {
-  "cursor": 80,
+  "cursor": 94,
   "contacted_domains": [
     "maidavaledentist.co.uk",
     "aerodentistry.com",
@@ -127,7 +127,9 @@
     "brooklynplaza.org",
     "ahd-clinic.business.site",
     "yourlaserskincare.com",
-    "drstevenbecker.com"
+    "drstevenbecker.com",
+    "tsmedicalcentre.com",
+    "kidcrew.com"
   ],
   "contacted_emails": [
     "info@maidavaledentist.co.uk",
@@ -256,7 +258,9 @@
     "info@brooklynplaza.org",
     "matthewknorton1@gmail.com",
     "info@yourlaserskincare.com",
-    "drsgbecker@gmail.com"
+    "drsgbecker@gmail.com",
+    "info@tsmedicalcentre.com",
+    "medical@kidcrew.com"
   ],
   "history": [
     {
@@ -1125,9 +1129,19 @@
       "domain": "drstevenbecker.com",
       "email": "drsgbecker@gmail.com",
       "sent_date": "2026-12-24T19:30:59.815695+00:00"
+    },
+    {
+      "domain": "tsmedicalcentre.com",
+      "email": "info@tsmedicalcentre.com",
+      "sent_date": "2026-12-25T07:39:37.995820+00:00"
+    },
+    {
+      "domain": "kidcrew.com",
+      "email": "medical@kidcrew.com",
+      "sent_date": "2026-12-25T07:39:43.688045+00:00"
     }
   ],
-  "updated_at": "2026-12-24T19:31:19.984318+00:00",
+  "updated_at": "2026-12-25T07:39:43.688148+00:00",
   "bounced_emails": [
     "bpc@mbchc.com",
     "hello@labiaplastynewyorkcity.com",
