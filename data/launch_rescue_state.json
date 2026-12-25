@@ -253,19 +253,25 @@
     {
       "domain": "drive.google.com",
       "email": "nitinbansal85.v2.1@gmail.com",
-      "sent_date": "2026-12-22T23:29:42.536630+00:00"
+      "sent_date": "2026-12-22T23:29:42.536630+00:00",
+      "followup_sent": true,
+      "followup_sent_at": "2026-12-25T06:51:55.912115+00:00"
     },
     {
       "domain": "amazon.com",
       "email": "api-services-support@amazon.com",
-      "sent_date": "2026-12-22T23:29:48.866924+00:00"
+      "sent_date": "2026-12-22T23:29:48.866924+00:00",
+      "followup_sent": true,
+      "followup_sent_at": "2026-12-25T06:51:55.912115+00:00"
     },
     {
       "domain": "husnexa.pk",
       "email": "support@husnexa.pk",
-      "sent_date": "2026-12-22T23:29:54.964740+00:00"
+      "sent_date": "2026-12-22T23:29:54.964740+00:00",
+      "followup_sent": true,
+      "followup_sent_at": "2026-12-25T06:51:55.912115+00:00"
     }
   ],
-  "updated_at": "2026-12-24T19:09:48.567194+00:00",
+  "updated_at": "2026-12-25T06:52:06.150806+00:00",
   "post_fix_bounced_emails": []
 }
