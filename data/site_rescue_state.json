@@ -1,5 +1,5 @@
 {
-  "cursor": 2,
+  "cursor": 16,
   "contacted_domains": [
     "maidavaledentist.co.uk",
     "aerodentistry.com",
@@ -131,7 +131,8 @@
     "tsmedicalcentre.com",
     "kidcrew.com",
     "rainiervet.com",
-    "chiropodyclinic.co.uk"
+    "chiropodyclinic.co.uk",
+    "spinemdt.com"
   ],
   "contacted_emails": [
     "info@maidavaledentist.co.uk",
@@ -264,7 +265,8 @@
     "info@tsmedicalcentre.com",
     "medical@kidcrew.com",
     "info@rainiervet.com",
-    "info@chiropodyclinic.co.uk"
+    "info@chiropodyclinic.co.uk",
+    "info@spinemdt.com"
   ],
   "history": [
     {
@@ -1157,9 +1159,14 @@
       "domain": "chiropodyclinic.co.uk",
       "email": "info@chiropodyclinic.co.uk",
       "sent_date": "2026-12-26T07:15:03.290837+00:00"
+    },
+    {
+      "domain": "spinemdt.com",
+      "email": "info@spinemdt.com",
+      "sent_date": "2026-12-26T18:03:08.851449+00:00"
     }
   ],
-  "updated_at": "2026-12-26T07:15:13.705805+00:00",
+  "updated_at": "2026-12-26T18:03:08.851541+00:00",
   "bounced_emails": [
     "bpc@mbchc.com",
     "hello@labiaplastynewyorkcity.com",
