@@ -1,5 +1,5 @@
 {
-  "cursor": 16,
+  "cursor": 30,
   "contacted_domains": [
     "maidavaledentist.co.uk",
     "aerodentistry.com",
@@ -1133,12 +1133,16 @@
     {
       "domain": "yourlaserskincare.com",
       "email": "info@yourlaserskincare.com",
-      "sent_date": "2026-12-24T19:30:54.103934+00:00"
+      "sent_date": "2026-12-24T19:30:54.103934+00:00",
+      "followup_sent": true,
+      "followup_sent_at": "2026-12-26T22:46:49.502053+00:00"
     },
     {
       "domain": "drstevenbecker.com",
       "email": "drsgbecker@gmail.com",
-      "sent_date": "2026-12-24T19:30:59.815695+00:00"
+      "sent_date": "2026-12-24T19:30:59.815695+00:00",
+      "followup_sent": true,
+      "followup_sent_at": "2026-12-26T22:46:49.502053+00:00"
     },
     {
       "domain": "tsmedicalcentre.com",
@@ -1166,7 +1170,7 @@
       "sent_date": "2026-12-26T18:03:08.851449+00:00"
     }
   ],
-  "updated_at": "2026-12-26T20:37:36.056905+00:00",
+  "updated_at": "2026-12-26T22:46:55.223889+00:00",
   "bounced_emails": [
     "bpc@mbchc.com",
     "hello@labiaplastynewyorkcity.com",
