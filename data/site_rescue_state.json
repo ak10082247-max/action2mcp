@@ -1,5 +1,5 @@
 {
-  "cursor": 108,
+  "cursor": 2,
   "contacted_domains": [
     "maidavaledentist.co.uk",
     "aerodentistry.com",
@@ -129,7 +129,9 @@
     "yourlaserskincare.com",
     "drstevenbecker.com",
     "tsmedicalcentre.com",
-    "kidcrew.com"
+    "kidcrew.com",
+    "rainiervet.com",
+    "chiropodyclinic.co.uk"
   ],
   "contacted_emails": [
     "info@maidavaledentist.co.uk",
@@ -260,7 +262,9 @@
     "info@yourlaserskincare.com",
     "drsgbecker@gmail.com",
     "info@tsmedicalcentre.com",
-    "medical@kidcrew.com"
+    "medical@kidcrew.com",
+    "info@rainiervet.com",
+    "info@chiropodyclinic.co.uk"
   ],
   "history": [
     {
@@ -1108,12 +1112,16 @@
     {
       "domain": "ferryroadfootclinic.co.uk",
       "email": "ferryroadfootclinic@yahoo.co.uk",
-      "sent_date": "2026-12-23T19:36:24.706561+00:00"
+      "sent_date": "2026-12-23T19:36:24.706561+00:00",
+      "followup_sent": true,
+      "followup_sent_at": "2026-12-26T07:15:08.292605+00:00"
     },
     {
       "domain": "brooklynplaza.org",
       "email": "info@brooklynplaza.org",
-      "sent_date": "2026-12-23T19:36:30.410713+00:00"
+      "sent_date": "2026-12-23T19:36:30.410713+00:00",
+      "followup_sent": true,
+      "followup_sent_at": "2026-12-26T07:15:08.292605+00:00"
     },
     {
       "domain": "ahd-clinic.business.site",
@@ -1139,9 +1147,19 @@
       "domain": "kidcrew.com",
       "email": "medical@kidcrew.com",
       "sent_date": "2026-12-25T07:39:43.688045+00:00"
+    },
+    {
+      "domain": "rainiervet.com",
+      "email": "info@rainiervet.com",
+      "sent_date": "2026-12-26T07:14:57.661390+00:00"
+    },
+    {
+      "domain": "chiropodyclinic.co.uk",
+      "email": "info@chiropodyclinic.co.uk",
+      "sent_date": "2026-12-26T07:15:03.290837+00:00"
     }
   ],
-  "updated_at": "2026-12-25T19:17:45.192822+00:00",
+  "updated_at": "2026-12-26T07:15:13.705805+00:00",
   "bounced_emails": [
     "bpc@mbchc.com",
     "hello@labiaplastynewyorkcity.com",
