@@ -1223,7 +1223,7 @@
       "sent_date": "2026-12-27T14:30:10.828479+00:00"
     }
   ],
-  "updated_at": "2026-12-27T14:30:21.104552+00:00",
+  "updated_at": "2026-12-27T18:41:51.343245+00:00",
   "bounced_emails": [
     "bpc@mbchc.com",
     "hello@labiaplastynewyorkcity.com",
@@ -1235,8 +1235,10 @@
   "replied_emails": [
     "accountquery-bbs@circlehealthgroup.co.uk",
     "health@1clinic.ca",
+    "hello@smilepop.com",
     "info@interbayvet.com",
-    "info@spinemdt.com"
+    "info@spinemdt.com",
+    "ronaldbirnbaumdds@gmail.com"
   ],
   "paid_sales": 0,
   "daily_cap": 20,
