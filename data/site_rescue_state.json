@@ -1,5 +1,5 @@
 {
-  "cursor": 30,
+  "cursor": 44,
   "contacted_domains": [
     "maidavaledentist.co.uk",
     "aerodentistry.com",
@@ -132,7 +132,9 @@
     "kidcrew.com",
     "rainiervet.com",
     "chiropodyclinic.co.uk",
-    "spinemdt.com"
+    "spinemdt.com",
+    "vitaliteeth.co.uk",
+    "abbeymountdental.com"
   ],
   "contacted_emails": [
     "info@maidavaledentist.co.uk",
@@ -266,7 +268,9 @@
     "medical@kidcrew.com",
     "info@rainiervet.com",
     "info@chiropodyclinic.co.uk",
-    "info@spinemdt.com"
+    "info@spinemdt.com",
+    "info@vitaliteeth.co.uk",
+    "info@abbeymountdental.com"
   ],
   "history": [
     {
@@ -1168,9 +1172,19 @@
       "domain": "spinemdt.com",
       "email": "info@spinemdt.com",
       "sent_date": "2026-12-26T18:03:08.851449+00:00"
+    },
+    {
+      "domain": "vitaliteeth.co.uk",
+      "email": "info@vitaliteeth.co.uk",
+      "sent_date": "2026-12-27T07:08:30.137317+00:00"
+    },
+    {
+      "domain": "abbeymountdental.com",
+      "email": "info@abbeymountdental.com",
+      "sent_date": "2026-12-27T07:08:36.049557+00:00"
     }
   ],
-  "updated_at": "2026-12-26T22:46:55.223889+00:00",
+  "updated_at": "2026-12-27T07:08:36.049648+00:00",
   "bounced_emails": [
     "bpc@mbchc.com",
     "hello@labiaplastynewyorkcity.com",
