@@ -1,5 +1,5 @@
 {
-  "cursor": 44,
+  "cursor": 58,
   "contacted_domains": [
     "maidavaledentist.co.uk",
     "aerodentistry.com",
@@ -134,7 +134,12 @@
     "chiropodyclinic.co.uk",
     "spinemdt.com",
     "vitaliteeth.co.uk",
-    "abbeymountdental.com"
+    "abbeymountdental.com",
+    "drbirnbaum.com",
+    "smilepop.com",
+    "healthneeduc.com",
+    "infinitydermatology.com",
+    "manhattangrandoptical.com"
   ],
   "contacted_emails": [
     "info@maidavaledentist.co.uk",
@@ -270,7 +275,12 @@
     "info@chiropodyclinic.co.uk",
     "info@spinemdt.com",
     "info@vitaliteeth.co.uk",
-    "info@abbeymountdental.com"
+    "info@abbeymountdental.com",
+    "ronaldbirnbaumdds@gmail.com",
+    "hello@smilepop.com",
+    "info@healthneeduc.com",
+    "help.infinityderm@gmail.com",
+    "mgoptical203@gmail.com"
   ],
   "history": [
     {
@@ -1151,12 +1161,16 @@
     {
       "domain": "tsmedicalcentre.com",
       "email": "info@tsmedicalcentre.com",
-      "sent_date": "2026-12-25T07:39:37.995820+00:00"
+      "sent_date": "2026-12-25T07:39:37.995820+00:00",
+      "followup_sent": true,
+      "followup_sent_at": "2026-12-27T14:30:15.829878+00:00"
     },
     {
       "domain": "kidcrew.com",
       "email": "medical@kidcrew.com",
-      "sent_date": "2026-12-25T07:39:43.688045+00:00"
+      "sent_date": "2026-12-25T07:39:43.688045+00:00",
+      "followup_sent": true,
+      "followup_sent_at": "2026-12-27T14:30:15.829878+00:00"
     },
     {
       "domain": "rainiervet.com",
@@ -1182,9 +1196,34 @@
       "domain": "abbeymountdental.com",
       "email": "info@abbeymountdental.com",
       "sent_date": "2026-12-27T07:08:36.049557+00:00"
+    },
+    {
+      "domain": "drbirnbaum.com",
+      "email": "ronaldbirnbaumdds@gmail.com",
+      "sent_date": "2026-12-27T14:29:47.897718+00:00"
+    },
+    {
+      "domain": "smilepop.com",
+      "email": "hello@smilepop.com",
+      "sent_date": "2026-12-27T14:29:53.447483+00:00"
+    },
+    {
+      "domain": "healthneeduc.com",
+      "email": "info@healthneeduc.com",
+      "sent_date": "2026-12-27T14:29:59.007390+00:00"
+    },
+    {
+      "domain": "infinitydermatology.com",
+      "email": "help.infinityderm@gmail.com",
+      "sent_date": "2026-12-27T14:30:04.631612+00:00"
+    },
+    {
+      "domain": "manhattangrandoptical.com",
+      "email": "mgoptical203@gmail.com",
+      "sent_date": "2026-12-27T14:30:10.828479+00:00"
     }
   ],
-  "updated_at": "2026-12-27T07:08:36.049648+00:00",
+  "updated_at": "2026-12-27T14:30:21.104552+00:00",
   "bounced_emails": [
     "bpc@mbchc.com",
     "hello@labiaplastynewyorkcity.com",
