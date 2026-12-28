@@ -278,7 +278,9 @@
     {
       "domain": "vanhunteradams.com",
       "email": "maniac@softwaremaniacs.org",
-      "sent_date": "2026-12-26T22:19:20.718035+00:00"
+      "sent_date": "2026-12-26T22:19:20.718035+00:00",
+      "followup_sent": true,
+      "followup_sent_at": "2026-12-28T22:54:41.986824+00:00"
     },
     {
       "domain": "ologan.com",
@@ -286,6 +288,6 @@
       "sent_date": "2026-12-28T07:17:00.928345+00:00"
     }
   ],
-  "updated_at": "2026-12-28T07:17:00.928423+00:00",
+  "updated_at": "2026-12-28T22:54:43.425229+00:00",
   "post_fix_bounced_emails": []
 }
