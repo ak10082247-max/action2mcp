@@ -29,7 +29,8 @@
     "drive.google.com",
     "amazon.com",
     "husnexa.pk",
-    "vanhunteradams.com"
+    "vanhunteradams.com",
+    "ologan.com"
   ],
   "contacted_emails": [
     "yugakhans@gmail.com",
@@ -61,7 +62,8 @@
     "nitinbansal85.v2.1@gmail.com",
     "api-services-support@amazon.com",
     "support@husnexa.pk",
-    "maniac@softwaremaniacs.org"
+    "maniac@softwaremaniacs.org",
+    "hello@ologan.com"
   ],
   "bounced_emails": [],
   "replied_emails": [
@@ -277,8 +279,13 @@
       "domain": "vanhunteradams.com",
       "email": "maniac@softwaremaniacs.org",
       "sent_date": "2026-12-26T22:19:20.718035+00:00"
+    },
+    {
+      "domain": "ologan.com",
+      "email": "hello@ologan.com",
+      "sent_date": "2026-12-28T07:17:00.928345+00:00"
     }
   ],
-  "updated_at": "2026-12-26T22:19:20.718118+00:00",
+  "updated_at": "2026-12-28T07:17:00.928423+00:00",
   "post_fix_bounced_emails": []
 }
