@@ -1,5 +1,5 @@
 {
-  "cursor": 72,
+  "cursor": 86,
   "contacted_domains": [
     "maidavaledentist.co.uk",
     "aerodentistry.com",
@@ -139,7 +139,9 @@
     "smilepop.com",
     "healthneeduc.com",
     "infinitydermatology.com",
-    "manhattangrandoptical.com"
+    "manhattangrandoptical.com",
+    "riverydental.com",
+    "wholehealthaustin.com"
   ],
   "contacted_emails": [
     "info@maidavaledentist.co.uk",
@@ -280,7 +282,9 @@
     "hello@smilepop.com",
     "info@healthneeduc.com",
     "help.infinityderm@gmail.com",
-    "mgoptical203@gmail.com"
+    "mgoptical203@gmail.com",
+    "highland@riverydental.com",
+    "info@wholehealthaustin.com"
   ],
   "history": [
     {
@@ -1175,12 +1179,16 @@
     {
       "domain": "rainiervet.com",
       "email": "info@rainiervet.com",
-      "sent_date": "2026-12-26T07:14:57.661390+00:00"
+      "sent_date": "2026-12-26T07:14:57.661390+00:00",
+      "followup_sent": true,
+      "followup_sent_at": "2026-12-28T08:01:29.621376+00:00"
     },
     {
       "domain": "chiropodyclinic.co.uk",
       "email": "info@chiropodyclinic.co.uk",
-      "sent_date": "2026-12-26T07:15:03.290837+00:00"
+      "sent_date": "2026-12-26T07:15:03.290837+00:00",
+      "followup_sent": true,
+      "followup_sent_at": "2026-12-28T08:01:29.621376+00:00"
     },
     {
       "domain": "spinemdt.com",
@@ -1221,9 +1229,19 @@
       "domain": "manhattangrandoptical.com",
       "email": "mgoptical203@gmail.com",
       "sent_date": "2026-12-27T14:30:10.828479+00:00"
+    },
+    {
+      "domain": "riverydental.com",
+      "email": "highland@riverydental.com",
+      "sent_date": "2026-12-28T08:01:19.044155+00:00"
+    },
+    {
+      "domain": "wholehealthaustin.com",
+      "email": "info@wholehealthaustin.com",
+      "sent_date": "2026-12-28T08:01:24.620108+00:00"
     }
   ],
-  "updated_at": "2026-12-27T22:51:15.561583+00:00",
+  "updated_at": "2026-12-28T08:01:34.979617+00:00",
   "bounced_emails": [
     "bpc@mbchc.com",
     "hello@labiaplastynewyorkcity.com",
