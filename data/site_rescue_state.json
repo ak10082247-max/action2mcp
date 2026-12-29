@@ -1,5 +1,5 @@
 {
-  "cursor": 114,
+  "cursor": 8,
   "contacted_domains": [
     "maidavaledentist.co.uk",
     "aerodentistry.com",
@@ -141,7 +141,8 @@
     "infinitydermatology.com",
     "manhattangrandoptical.com",
     "riverydental.com",
-    "wholehealthaustin.com"
+    "wholehealthaustin.com",
+    "woodfieldroadsurgery.co.uk"
   ],
   "contacted_emails": [
     "info@maidavaledentist.co.uk",
@@ -284,7 +285,8 @@
     "help.infinityderm@gmail.com",
     "mgoptical203@gmail.com",
     "highland@riverydental.com",
-    "info@wholehealthaustin.com"
+    "info@wholehealthaustin.com",
+    "woodfieldroadsurgery.wpct@nhs.net"
   ],
   "history": [
     {
@@ -1222,17 +1224,23 @@
     {
       "domain": "healthneeduc.com",
       "email": "info@healthneeduc.com",
-      "sent_date": "2026-12-27T14:29:59.007390+00:00"
+      "sent_date": "2026-12-27T14:29:59.007390+00:00",
+      "followup_sent": true,
+      "followup_sent_at": "2026-12-29T20:47:18.594552+00:00"
     },
     {
       "domain": "infinitydermatology.com",
       "email": "help.infinityderm@gmail.com",
-      "sent_date": "2026-12-27T14:30:04.631612+00:00"
+      "sent_date": "2026-12-27T14:30:04.631612+00:00",
+      "followup_sent": true,
+      "followup_sent_at": "2026-12-29T20:47:18.594552+00:00"
     },
     {
       "domain": "manhattangrandoptical.com",
       "email": "mgoptical203@gmail.com",
-      "sent_date": "2026-12-27T14:30:10.828479+00:00"
+      "sent_date": "2026-12-27T14:30:10.828479+00:00",
+      "followup_sent": true,
+      "followup_sent_at": "2026-12-29T20:47:18.594552+00:00"
     },
     {
       "domain": "riverydental.com",
@@ -1243,9 +1251,14 @@
       "domain": "wholehealthaustin.com",
       "email": "info@wholehealthaustin.com",
       "sent_date": "2026-12-28T08:01:24.620108+00:00"
+    },
+    {
+      "domain": "woodfieldroadsurgery.co.uk",
+      "email": "woodfieldroadsurgery.wpct@nhs.net",
+      "sent_date": "2026-12-29T20:47:13.592812+00:00"
     }
   ],
-  "updated_at": "2026-12-29T08:17:52.146653+00:00",
+  "updated_at": "2026-12-29T20:47:29.069326+00:00",
   "bounced_emails": [
     "bpc@mbchc.com",
     "hello@labiaplastynewyorkcity.com",
