@@ -1,5 +1,5 @@
 {
-  "cursor": 100,
+  "cursor": 114,
   "contacted_domains": [
     "maidavaledentist.co.uk",
     "aerodentistry.com",
@@ -1198,12 +1198,16 @@
     {
       "domain": "vitaliteeth.co.uk",
       "email": "info@vitaliteeth.co.uk",
-      "sent_date": "2026-12-27T07:08:30.137317+00:00"
+      "sent_date": "2026-12-27T07:08:30.137317+00:00",
+      "followup_sent": true,
+      "followup_sent_at": "2026-12-29T08:17:46.551370+00:00"
     },
     {
       "domain": "abbeymountdental.com",
       "email": "info@abbeymountdental.com",
-      "sent_date": "2026-12-27T07:08:36.049557+00:00"
+      "sent_date": "2026-12-27T07:08:36.049557+00:00",
+      "followup_sent": true,
+      "followup_sent_at": "2026-12-29T08:17:46.551370+00:00"
     },
     {
       "domain": "drbirnbaum.com",
@@ -1241,7 +1245,7 @@
       "sent_date": "2026-12-28T08:01:24.620108+00:00"
     }
   ],
-  "updated_at": "2026-12-28T23:20:50.695472+00:00",
+  "updated_at": "2026-12-29T08:17:52.146653+00:00",
   "bounced_emails": [
     "bpc@mbchc.com",
     "hello@labiaplastynewyorkcity.com",
