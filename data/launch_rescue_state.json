@@ -287,7 +287,9 @@
     {
       "domain": "ologan.com",
       "email": "hello@ologan.com",
-      "sent_date": "2026-12-28T07:17:00.928345+00:00"
+      "sent_date": "2026-12-28T07:17:00.928345+00:00",
+      "followup_sent": true,
+      "followup_sent_at": "2026-12-30T19:51:35.323559+00:00"
     },
     {
       "domain": "utilitar.io",
@@ -295,6 +297,6 @@
       "sent_date": "2026-12-29T07:36:45.143424+00:00"
     }
   ],
-  "updated_at": "2026-12-29T07:36:45.143526+00:00",
+  "updated_at": "2026-12-30T19:51:36.236576+00:00",
   "post_fix_bounced_emails": []
 }
