@@ -1,5 +1,5 @@
 {
-  "cursor": 22,
+  "cursor": 36,
   "contacted_domains": [
     "maidavaledentist.co.uk",
     "aerodentistry.com",
@@ -1245,12 +1245,16 @@
     {
       "domain": "riverydental.com",
       "email": "highland@riverydental.com",
-      "sent_date": "2026-12-28T08:01:19.044155+00:00"
+      "sent_date": "2026-12-28T08:01:19.044155+00:00",
+      "followup_sent": true,
+      "followup_sent_at": "2026-12-30T20:13:36.033343+00:00"
     },
     {
       "domain": "wholehealthaustin.com",
       "email": "info@wholehealthaustin.com",
-      "sent_date": "2026-12-28T08:01:24.620108+00:00"
+      "sent_date": "2026-12-28T08:01:24.620108+00:00",
+      "followup_sent": true,
+      "followup_sent_at": "2026-12-30T20:13:36.033343+00:00"
     },
     {
       "domain": "woodfieldroadsurgery.co.uk",
@@ -1258,7 +1262,7 @@
       "sent_date": "2026-12-29T20:47:13.592812+00:00"
     }
   ],
-  "updated_at": "2026-12-30T07:52:06.441337+00:00",
+  "updated_at": "2026-12-30T20:13:41.534085+00:00",
   "bounced_emails": [
     "bpc@mbchc.com",
     "hello@labiaplastynewyorkcity.com",
