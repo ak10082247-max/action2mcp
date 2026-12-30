@@ -13,3 +13,13 @@ B2B_CONTACT_EMAIL = "armkhan18@gmail.com"
 
 [triggers]
 crons = ["0 */6 * * *"]
+
+[[kv_namespaces]]
+binding = "FUNNEL_KV"
+id = "31ded3e046524abf920e1f42edabf290"
+
+[observability]
+enabled = true
+
+[observability.traces]
+enabled = true

@@ -9,3 +9,13 @@ SERVICE_NAME = "art50-scan"
 ENVIRONMENT = "production"
 MERCHANT_BASE_ADDRESS = "0x80E0Ae84679b7f11bE171DaADd492FBECf628cd6"
 MERCHANT_SOLANA_ATA = "DD3A7jaXFeHcif9eYj6Vhomuxypat5Yxi8ow6wxz27yL"
+
+[[kv_namespaces]]
+binding = "FUNNEL_KV"
+id = "31ded3e046524abf920e1f42edabf290"
+
+[observability]
+enabled = true
+
+[observability.traces]
+enabled = true

@@ -405,7 +405,7 @@ function renderLandingHtml(origin) {
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Action2MCP — Convert Retiring OpenAI Custom GPT Actions to Remote MCP Before Dec 11</title>
+  <title>Action2MCP — Convert OpenAI Custom GPT OpenAPI Actions to Remote MCP</title>
   <style>
     :root { color-scheme: dark; }
     body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: #090b10; color: #f8fafc; margin: 0 auto; max-width: 1120px; padding: 1.5rem 1rem 4rem; line-height: 1.55; }
@@ -434,7 +434,7 @@ function renderLandingHtml(origin) {
 </head>
 <body>
   <div class="banner">
-    <span>OPENAI CUSTOM GPT RETIREMENT: <strong>${countdown.days_remaining} DAYS LEFT</strong> (Dec 11, 2026)</span>
+    <span>${countdown.retired ? "OPENAI CUSTOM GPT ACTIONS RETIRED (Dec 11, 2026) — <strong>MIGRATE TO REMOTE MCP</strong>" : `OPENAI CUSTOM GPT RETIREMENT: <strong>${countdown.days_remaining} DAYS LEFT</strong> (Dec 11, 2026)`}</span>
     <span style="font-size:0.88rem;color:#fee2e2;">OpenAI's built-in Plugin migrator drops 100% of Custom Actions. Convert OpenAPI -&gt; Remote MCP in 3 seconds.</span>
   </div>
 
@@ -497,7 +497,7 @@ function renderLandingHtml(origin) {
                 <strong>Instant Hosted MCP URL</strong>
                 <span class="price" style="color:#fbbf24;"><span style="text-decoration:line-through;color:#94a3b8;font-size:0.95rem;margin-right:0.35rem;">$25</span>$10 Deal</span>
               </div>
-              <p style="font-size:0.84rem;color:#cbd5e1;margin:0.45rem 0 0.75rem;">Zero terminal, zero Cloudflare setup. Pay once ($10 deal, normally $25), get your live <code>/mcp/h/&lt;token&gt;</code> URL instantly, paste it into ChatGPT <code>Plugins &rarr; Add custom MCP server</code>, and beat the Dec 11 shutdown in 60 seconds.</p>
+              <p style="font-size:0.84rem;color:#cbd5e1;margin:0.45rem 0 0.75rem;">Zero terminal, zero Cloudflare setup. Pay once ($10 deal, normally $25), get your live <code>/mcp/h/&lt;token&gt;</code> URL instantly, paste it into ChatGPT <code>Plugins &rarr; Add custom MCP server</code>, and replace retired Custom GPT Actions in 60 seconds.</p>
             </div>
             <div class="cta-stack">
               <button class="btn btn-amber" onclick="checkoutStripe('hosted')">Get Instant Hosted MCP ($10 Deal — was $25)</button>
@@ -664,7 +664,7 @@ function renderFulfillmentConsoleHtml(fulfillment, origin) {
   ${
     fulfillment.management_token
       ? `<div class="card">
-          <h3>2. $15 Hosted Remote MCP Bridge &amp; Management Token</h3>
+          <h3>2. $10 Hosted Remote MCP Bridge &amp; Management Token</h3>
           <p style="color:#cbd5e1;font-size:0.9rem;">Your HMAC Management Token:</p>
           <code>${escapeHtml(fulfillment.management_token)}</code>
           ${fulfillment.hosted_bridge_url ? `<p>Hosted MCP URL (paste in ChatGPT Plugins):</p><code>${escapeHtml(fulfillment.hosted_bridge_url)}</code>` : ""}
@@ -823,7 +823,7 @@ export default {
         JSON.stringify(
           {
             name: "Action2MCP",
-            description: "OpenAI Custom GPT Action to Remote MCP & SKILL.md Rescue Compiler before Dec 11, 2026.",
+            description: "OpenAI Custom GPT Action to Remote MCP & SKILL.md Migration Compiler (post-Dec 11, 2026 retirement).",
             protocol: "x402-v2",
             mcpEndpoint: `${url.origin}/mcp`,
             capabilities: ["openapi_to_mcp", "skill_md_export", "cloudflare_worker_bundle"],
@@ -839,7 +839,7 @@ export default {
       return new Response(
         `---
 name: action2mcp
-description: Compile retiring OpenAI Custom GPT Actions (OpenAPI 3.0/3.1 JSON or YAML) into Cloudflare Remote MCP Servers and SKILL.md bundles before Dec 11, 2026.
+description: Compile retired OpenAI Custom GPT Actions (OpenAPI 3.0/3.1 JSON or YAML) into Cloudflare Remote MCP Servers and SKILL.md bundles.
 ---
 # Action2MCP
 
@@ -1484,7 +1484,7 @@ description: Compile retiring OpenAI Custom GPT Actions (OpenAPI 3.0/3.1 JSON or
                 {
                   name: "convert_openapi_to_mcp",
                   description:
-                    "Compile an OpenAI Custom GPT OpenAPI 3.0/3.1 JSON or YAML Action schema into MCP tools/list definitions, SKILL.md, and Cloudflare Worker migration code before the Dec 11, 2026 retirement.",
+                    "Compile a retired OpenAI Custom GPT OpenAPI 3.0/3.1 JSON or YAML Action schema into MCP tools/list definitions, SKILL.md, and Cloudflare Worker migration code.",
                   inputSchema: {
                     type: "object",
                     properties: {
@@ -1535,7 +1535,7 @@ description: Compile retiring OpenAI Custom GPT Actions (OpenAPI 3.0/3.1 JSON or
                         free_download_zip_url: `${url.origin}/api/download-free`,
                         hosted_checkout_url: `${url.origin}/api/checkout?tier=hosted`,
                         hosted_x402_url: `${url.origin}/api/buy?tier=hosted`,
-                        hosted_price_usd: 25,
+                        hosted_price_usd: 10,
                       },
                       null,
                       2,

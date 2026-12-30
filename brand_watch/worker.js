@@ -63,7 +63,7 @@ export const BRAND_WATCH_PLANS = {
     sku: "cautionwatch-alerts-v1",
     name: "30-Day Live Caution-Video Alert Watchlist & Webhook Pass — $15",
     description:
-      "Automated polling for your business, brand, or personal name across high-risk TikTok keywords + instant live email/webhook alerts on Caution matches.",
+      "Automated polling for your business, brand, or personal name across high-risk TikTok keywords + webhook alerts (Make.com/Slack/HTTP) & archived dossier ZIP on Caution matches.",
     amountCents: 1500,
     amountMicro: 15000000,
     originalCents: 9900,
@@ -600,6 +600,12 @@ function renderLanding(origin, contactEmail) {
 
 async function buildPackForTarget(targetBrand, tier, bodyParams = {}, env = null) {
   const scan = await runCautionOnlyScan(targetBrand, env?.FUNNEL_KV || null);
+  if (tier !== "retainer" && (!scan.matched_count || scan.matched_count < 1)) {
+    throw Object.assign(
+      new Error(`No archived TikTok Caution-flagged clips matched '${targetBrand}' (${scan.total_stored_caution_videos || 0} clips currently archived). Use POST /api/report-account first or choose an archived handle/tag; no payment collected.`),
+      { httpStatus: 422 },
+    );
+  }
   return buildCautionDossier(targetBrand, tier, scan, bodyParams.notes || "");
 }
 

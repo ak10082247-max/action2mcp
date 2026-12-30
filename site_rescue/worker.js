@@ -177,16 +177,10 @@ function renderLanding(origin) {
 }
 
 async function buildPackForTarget(targetDomain, tier, bodyParams = {}) {
-  let diag;
-  try {
-    diag = await analyzeLocalBusinessSite(targetDomain, fetch, {
-      ssl_days_remaining: bodyParams.ssl_days_remaining,
-      brokenUrl: bodyParams.broken_url,
-    });
-  } catch (err) {
-    if (err.httpStatus === 400 || err.httpStatus === 403) throw err;
-    diag = { domain: targetDomain, business_name: targetDomain, broken_links: [], https_redirect_ok: false, has_localbusiness_schema: false, missing_viewport: false, insecure_http_assets: [], issues: [err.message] };
-  }
+  const diag = await analyzeLocalBusinessSite(targetDomain, fetch, {
+    ssl_days_remaining: bodyParams.ssl_days_remaining,
+    brokenUrl: bodyParams.broken_url,
+  });
   return { domain: diag.domain, diagnostic: diag, files: buildSiteRecoveryBundle(diag, tier) };
 }
 

@@ -209,7 +209,7 @@ export function buildSiteRecoveryBundle(diag, tier = "pack") {
       brokenList.push({ url: diag.hint_broken_url, pathname: "/book-online", label: "Booking / Contact CTA", status: 404 });
     }
   }
-  const redirectTargets = brokenList.length > 0 ? brokenList : [{ url: `https://${domain}/book-online`, pathname: "/book-online", label: "Sample Broken Booking Path", status: 404 }];
+  const redirectTargets = brokenList;
 
   const csvRows = ["broken_url,broken_path,anchor_label,observed_http_status,recommended_redirect_target,action"];
   for (const b of redirectTargets) {
@@ -227,14 +227,17 @@ export function buildSiteRecoveryBundle(diag, tier = "pack") {
     "RewriteCond %{HTTPS} !=on",
     `RewriteRule ^(.*)$ https://${domain}/$1 [R=301,L]`,
     "",
-    "# Repair Broken Booking / Contact URLs",
-    ...redirectTargets.map((b) => `Redirect 301 ${b.pathname} /contact`),
+    ...(redirectTargets.length > 0
+      ? ["# Repair Broken Booking / Contact URLs", ...redirectTargets.map((b) => `Redirect 301 ${b.pathname} /contact`)]
+      : ["# No broken booking or contact URLs were detected during this live scan."]),
     "",
   ].join("\n");
 
   const nginxRules = [
     `# Nginx Server Redirect Snippet for ${domain}`,
-    ...redirectTargets.map((b) => `location = ${b.pathname} {\n    return 301 https://${domain}/contact;\n}`),
+    ...(redirectTargets.length > 0
+      ? redirectTargets.map((b) => `location = ${b.pathname} {\n    return 301 https://${domain}/contact;\n}`)
+      : ["# No broken booking or contact URLs were detected during this live scan."]),
     "",
   ].join("\n");
 

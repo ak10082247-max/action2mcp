@@ -247,7 +247,7 @@ function renderLanding(origin, contactEmail) {
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
   <title>Art50Scan — Check if your website is stripping AI image labels (EU AI Act Art. 50)</title>
-  <meta name="description" content="Free live check to see if Next.js, Cloudflare, Shopify, or Cloudinary is stripping C2PA AI image labels from your website before the Dec 2, 2026 EU AI Act Article 50 deadline." />
+  <meta name="description" content="Free live check to see if Next.js, Cloudflare, Shopify, or Cloudinary is stripping C2PA AI image labels from your website under active EU AI Act Article 50 enforcement." />
   <link rel="canonical" href="${escapeHtml(origin)}/" />
   <link rel="manifest" href="/manifest.json" />
   ${buildStructuredJsonLd(origin)}
@@ -524,7 +524,7 @@ function renderLanding(origin, contactEmail) {
     </section>
 
     <section id="pricing">
-      <h2>Need to fix your site before Dec 2?</h2>
+      <h2>Need to fix your site for EU AI Act Article 50?</h2>
       <p class="muted" style="margin:0 0 1rem;">Checking your site and inspecting/cleaning local files is free. If your CDN is stripping tags and you don&apos;t want to burn two days figuring out C2PA configs, download a ready-to-commit Fix Pack tailored to your exact domain. One-time payment, no subscription.</p>
 
       <div class="two-col">
@@ -551,7 +551,7 @@ function renderLanding(origin, contactEmail) {
             <p class="muted" style="margin:0 0 0.7rem;">For studios, agencies, and teams managing multiple EU client sites or AI apps:</p>
             <ul style="margin:0 0 1rem 1.1rem;padding:0;font-size:0.85rem;color:#44403c;">
               <li>Everything in the Single-Site Fix Pack</li>
-              <li>Multi-client rollout checklist for the Dec 2 deadline</li>
+              <li>Multi-client Article 50 enforcement rollout checklist</li>
               <li>Automated CI / API verification templates (<code>$0.05</code>/scan pay-as-you-go)</li>
               <li>Cross-device purchase restore by email + verifiable license key</li>
             </ul>
@@ -567,7 +567,7 @@ function renderLanding(origin, contactEmail) {
 
     <section id="enterprise-contact">
       <h2>Managing 10+ sites or need a custom signing pipeline?</h2>
-      <p class="muted" style="margin:0 0 0.85rem;">Drop your email and stack below if you want help rolling out C2PA signing or auditing multiple client domains before Dec 2.</p>
+      <p class="muted" style="margin:0 0 0.85rem;">Drop your email and stack below if you want help rolling out C2PA signing or auditing multiple client domains under active EU AI Act Article 50 enforcement.</p>
       <div class="panel">
         <form onsubmit="submitLead(event)">
           <div class="two-col">
@@ -1147,37 +1147,7 @@ function renderLanding(origin, contactEmail) {
 }
 
 async function buildPackForTarget(targetDomain, tier, bodyParams = {}, _env = null) {
-  let scan;
-  try {
-    scan = await scanLiveSiteArticle50(targetDomain, fetch);
-  } catch {
-    scan = {
-      ok: true,
-      mode: "offline_fallback",
-      target_url: /^https?:\/\//i.test(targetDomain) ? targetDomain : `https://${targetDomain}`,
-      hostname: String(targetDomain || "target-site.com").replace(/^https?:\/\//i, "").split("/")[0],
-      scanned_at: new Date().toISOString(),
-      deadline: getArticle50DeadlineInfo(),
-      readiness_score: 35,
-      verdict: "PARTIAL_GAPS_ACTION_NEEDED",
-      site_cdn: ["Origin / Edge CDN"],
-      page_disclosure: { hasVisibleDisclosure: false, signals: [] },
-      assets_scanned: 0,
-      assets_with_c2pa: 0,
-      assets_stripped_by_cdn: 0,
-      assets_with_leaked_prompts: 0,
-      assets_with_gps_risk: 0,
-      issues: [
-        {
-          severity: "HIGH",
-          code: "UNREACHABLE_OR_PRIVATE_ORIGIN",
-          title: "Live origin could not be fetched from edge during pack build — full generic CDN/CI Article 50 remediation kit included",
-          remediation: "Apply the included Cloudflare/Next.js/Cloudinary configs and GitHub Actions C2PA gate directly in your repo.",
-        },
-      ],
-      assets: [],
-    };
-  }
+  const scan = await scanLiveSiteArticle50(targetDomain, fetch);
   return buildArticle50ComplianceKit(targetDomain, tier, scan, bodyParams?.notes || "");
 }
 

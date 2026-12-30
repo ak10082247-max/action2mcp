@@ -174,13 +174,7 @@ function renderLanding(origin) {
 }
 
 async function buildPackForStore(targetDomain, tier) {
-  let diag;
-  try {
-    diag = await analyzeEcommerceStore(targetDomain, fetch);
-  } catch (err) {
-    if (err.httpStatus === 400 || err.httpStatus === 403) throw err;
-    diag = { domain: targetDomain, platform: "shopify", store_name: targetDomain, currency: "USD", schema_issues: [], undersized_images: [], broken_links: [], deprecated_script_tags: [], issues: [err.message] };
-  }
+  const diag = await analyzeEcommerceStore(targetDomain, fetch);
   return { domain: diag.domain, diagnostic: diag, files: buildStoreFixBundle(diag, tier) };
 }
 
