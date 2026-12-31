@@ -1,5 +1,5 @@
 {
-  "cursor": 50,
+  "cursor": 64,
   "contacted_domains": [
     "maidavaledentist.co.uk",
     "aerodentistry.com",
@@ -142,7 +142,9 @@
     "manhattangrandoptical.com",
     "riverydental.com",
     "wholehealthaustin.com",
-    "woodfieldroadsurgery.co.uk"
+    "woodfieldroadsurgery.co.uk",
+    "vmcdental.com",
+    "eriefamilyhealth.org"
   ],
   "contacted_emails": [
     "info@maidavaledentist.co.uk",
@@ -286,7 +288,9 @@
     "mgoptical203@gmail.com",
     "highland@riverydental.com",
     "info@wholehealthaustin.com",
-    "woodfieldroadsurgery.wpct@nhs.net"
+    "woodfieldroadsurgery.wpct@nhs.net",
+    "info@vmcdental.com",
+    "feedback@eriefamilyhealth.org"
   ],
   "history": [
     {
@@ -1260,9 +1264,19 @@
       "domain": "woodfieldroadsurgery.co.uk",
       "email": "woodfieldroadsurgery.wpct@nhs.net",
       "sent_date": "2026-12-29T20:47:13.592812+00:00"
+    },
+    {
+      "domain": "vmcdental.com",
+      "email": "info@vmcdental.com",
+      "sent_date": "2026-12-31T20:31:38.032476+00:00"
+    },
+    {
+      "domain": "eriefamilyhealth.org",
+      "email": "feedback@eriefamilyhealth.org",
+      "sent_date": "2026-12-31T20:31:43.789863+00:00"
     }
   ],
-  "updated_at": "2026-12-31T07:55:57.073208+00:00",
+  "updated_at": "2026-12-31T20:31:43.789949+00:00",
   "bounced_emails": [
     "bpc@mbchc.com",
     "hello@labiaplastynewyorkcity.com",
