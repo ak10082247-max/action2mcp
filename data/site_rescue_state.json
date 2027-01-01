@@ -1,5 +1,5 @@
 {
-  "cursor": 78,
+  "cursor": 92,
   "contacted_domains": [
     "maidavaledentist.co.uk",
     "aerodentistry.com",
@@ -144,7 +144,8 @@
     "wholehealthaustin.com",
     "woodfieldroadsurgery.co.uk",
     "vmcdental.com",
-    "eriefamilyhealth.org"
+    "eriefamilyhealth.org",
+    "austinpaindoctor.com"
   ],
   "contacted_emails": [
     "info@maidavaledentist.co.uk",
@@ -290,7 +291,8 @@
     "info@wholehealthaustin.com",
     "woodfieldroadsurgery.wpct@nhs.net",
     "info@vmcdental.com",
-    "feedback@eriefamilyhealth.org"
+    "feedback@eriefamilyhealth.org",
+    "referral@advancedpaincare.us"
   ],
   "history": [
     {
@@ -1276,9 +1278,14 @@
       "domain": "eriefamilyhealth.org",
       "email": "feedback@eriefamilyhealth.org",
       "sent_date": "2026-12-31T20:31:43.789863+00:00"
+    },
+    {
+      "domain": "austinpaindoctor.com",
+      "email": "referral@advancedpaincare.us",
+      "sent_date": "2027-01-01T20:51:27.101514+00:00"
     }
   ],
-  "updated_at": "2027-01-01T08:10:56.542636+00:00",
+  "updated_at": "2027-01-01T20:51:27.101599+00:00",
   "bounced_emails": [
     "bpc@mbchc.com",
     "hello@labiaplastynewyorkcity.com",
