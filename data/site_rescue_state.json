@@ -1,5 +1,5 @@
 {
-  "cursor": 64,
+  "cursor": 78,
   "contacted_domains": [
     "maidavaledentist.co.uk",
     "aerodentistry.com",
@@ -1263,7 +1263,9 @@
     {
       "domain": "woodfieldroadsurgery.co.uk",
       "email": "woodfieldroadsurgery.wpct@nhs.net",
-      "sent_date": "2026-12-29T20:47:13.592812+00:00"
+      "sent_date": "2026-12-29T20:47:13.592812+00:00",
+      "followup_sent": true,
+      "followup_sent_at": "2027-01-01T08:10:55.160315+00:00"
     },
     {
       "domain": "vmcdental.com",
@@ -1276,7 +1278,7 @@
       "sent_date": "2026-12-31T20:31:43.789863+00:00"
     }
   ],
-  "updated_at": "2026-12-31T20:31:43.789949+00:00",
+  "updated_at": "2027-01-01T08:10:56.542636+00:00",
   "bounced_emails": [
     "bpc@mbchc.com",
     "hello@labiaplastynewyorkcity.com",
