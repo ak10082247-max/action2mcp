@@ -31,7 +31,8 @@
     "husnexa.pk",
     "vanhunteradams.com",
     "ologan.com",
-    "utilitar.io"
+    "utilitar.io",
+    "ac32c3d90dddc99b1cd44dd87cd6141e.conew.app"
   ],
   "contacted_emails": [
     "yugakhans@gmail.com",
@@ -65,7 +66,8 @@
     "support@husnexa.pk",
     "maniac@softwaremaniacs.org",
     "hello@ologan.com",
-    "contact@utilitar.io"
+    "contact@utilitar.io",
+    "brian@pricebilt.info"
   ],
   "bounced_emails": [],
   "replied_emails": [
@@ -297,8 +299,13 @@
       "sent_date": "2026-12-29T07:36:45.143424+00:00",
       "followup_sent": true,
       "followup_sent_at": "2026-12-31T20:08:29.394790+00:00"
+    },
+    {
+      "domain": "ac32c3d90dddc99b1cd44dd87cd6141e.conew.app",
+      "email": "brian@pricebilt.info",
+      "sent_date": "2027-01-01T20:20:45.025890+00:00"
     }
   ],
-  "updated_at": "2026-12-31T20:08:30.119080+00:00",
+  "updated_at": "2027-01-01T20:20:45.025976+00:00",
   "post_fix_bounced_emails": []
 }
