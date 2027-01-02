@@ -32,7 +32,8 @@
     "vanhunteradams.com",
     "ologan.com",
     "utilitar.io",
-    "ac32c3d90dddc99b1cd44dd87cd6141e.conew.app"
+    "ac32c3d90dddc99b1cd44dd87cd6141e.conew.app",
+    "faironce.com"
   ],
   "contacted_emails": [
     "yugakhans@gmail.com",
@@ -67,7 +68,8 @@
     "maniac@softwaremaniacs.org",
     "hello@ologan.com",
     "contact@utilitar.io",
-    "brian@pricebilt.info"
+    "brian@pricebilt.info",
+    "support@faironce.com"
   ],
   "bounced_emails": [],
   "replied_emails": [
@@ -304,8 +306,13 @@
       "domain": "ac32c3d90dddc99b1cd44dd87cd6141e.conew.app",
       "email": "brian@pricebilt.info",
       "sent_date": "2027-01-01T20:20:45.025890+00:00"
+    },
+    {
+      "domain": "faironce.com",
+      "email": "support@faironce.com",
+      "sent_date": "2027-01-02T06:58:31.942952+00:00"
     }
   ],
-  "updated_at": "2027-01-01T20:20:45.025976+00:00",
+  "updated_at": "2027-01-02T06:58:31.943033+00:00",
   "post_fix_bounced_emails": []
 }
